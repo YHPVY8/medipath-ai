@@ -3,6 +3,10 @@ import { countries } from "./flow-international-countries.js";
 const copy = {
   en: {
     closed: "International registration is currently closed.",
+    registration: "Professional registration number",
+    timeZone: "Practice time zone",
+    chooseTimeZone: "Choose a time zone",
+    invalidPractice: "Check your professional registration number and practice time zone.",
     checking: "Checking availability…",
     unavailable: "Registration is unavailable for this practice country.",
     live: "Eligible doctors receive a 14-day Flow trial when their workspace is created. A subscription starts billing immediately if purchased and renews monthly until canceled.",
@@ -18,6 +22,10 @@ const copy = {
   },
   es: {
     closed: "El registro internacional está cerrado por ahora.",
+    registration: "Número de registro profesional",
+    timeZone: "Zona horaria de la consulta",
+    chooseTimeZone: "Selecciona una zona horaria",
+    invalidPractice: "Revisa tu número de registro profesional y la zona horaria de la consulta.",
     checking: "Consultando disponibilidad…",
     unavailable: "El registro no está disponible para este país.",
     live: "Los médicos elegibles reciben 14 días de prueba al crear su espacio de trabajo. Si contratas la suscripción, el cobro comienza de inmediato y se renueva cada mes hasta que la canceles.",
@@ -33,6 +41,10 @@ const copy = {
   },
   "pt-BR": {
     closed: "O cadastro internacional está fechado no momento.",
+    registration: "Número de registro profissional",
+    timeZone: "Fuso horário do consultório",
+    chooseTimeZone: "Selecione um fuso horário",
+    invalidPractice: "Confira seu número de registro profissional e o fuso horário do consultório.",
     checking: "Consultando disponibilidade…",
     unavailable: "O cadastro não está disponível para este país.",
     live: "Médicos elegíveis recebem 14 dias de teste na criação do espaço de trabalho. Se contratar a assinatura, a cobrança começa na hora e se renova mensalmente até o cancelamento.",
@@ -56,6 +68,34 @@ const root = document.querySelector(".international-card");
 const form = root.querySelector("form");
 const practice = root.querySelector('[name="practiceCountry"]');
 const fields = form.elements;
+const regionalFields = form.querySelector(".international-fields");
+const registrationLabel = document.createElement("label");
+const registration = document.createElement("input");
+registration.name = "professionalRegistration";
+registration.maxLength = 64;
+registrationLabel.append(messages.registration, registration);
+const timeZoneLabel = document.createElement("label");
+const timeZone = document.createElement("select");
+timeZone.name = "practiceTimeZone";
+timeZoneLabel.append(messages.timeZone, timeZone);
+regionalFields.append(registrationLabel, timeZoneLabel);
+fields.whatsapp.required = false;
+
+function showPracticeFields(offer) {
+  const zones = Array.isArray(offer.practiceTimeZones) ? offer.practiceTimeZones : [];
+  registration.required = offer.professionalRegistrationRequired === true;
+  registration.disabled = !registration.required;
+  registrationLabel.hidden = registration.disabled;
+  timeZone.disabled = zones.length === 0;
+  timeZone.required = zones.length > 1;
+  timeZoneLabel.hidden = zones.length < 2;
+  const options = zones.map(zone => new Option(zone.replaceAll("_", " "), zone));
+  if (timeZone.required) options.unshift(new Option(messages.chooseTimeZone, ""));
+  timeZone.replaceChildren(...options);
+}
+showPracticeFields({});
+
+const dateRegions = new Set(["US", "GB", "ES", "MX", "PT"]);
 const status = root.querySelector("[data-signup-status]");
 const offerText = root.querySelector("[data-offer]");
 const feedback = root.querySelector("[data-signup-feedback]");
@@ -174,6 +214,8 @@ practice.addEventListener("change", async () => {
   try { sessionStorage.setItem("medipath-practice-country", country); } catch {}
   clearChallenge();
   eligible = "";
+  registration.value = "";
+  showPracticeFields({});
   form.hidden = false;
   button.disabled = true;
   offerText.hidden = true;
@@ -198,6 +240,7 @@ practice.addEventListener("change", async () => {
     await loadChallenge();
     if (request !== selection) return;
     fields.whatsapp.placeholder = countries[country] || "";
+    showPracticeFields(offer);
     root.querySelector("[data-terms]").href = legalUrl(approved.termsUrl);
     root.querySelector("[data-privacy]").href = legalUrl(approved.privacyUrl);
     form.hidden = false;
@@ -256,11 +299,16 @@ form.addEventListener("submit", async event => {
     ...(value("specialty") ? {specialty: value("specialty")} : {}),
     practiceCountry: eligible,
     practiceCountryConfirmed: Boolean(eligible && eligible === practice.value),
-    whatsapp: value("whatsapp"),
     turnstileToken: token,
     ...attribution(),
     international: {
       language,
+      dateRegion: dateRegions.has(eligible) ? eligible : "ISO",
+      ...(value("whatsapp") ? { phone: value("whatsapp"), phoneCountry: eligible } : {}),
+      ...(value("professionalRegistration")
+        ? { registration: { number: value("professionalRegistration"), issuingCountry: eligible } }
+        : {}),
+      ...(value("practiceTimeZone") ? { practiceTimeZone: value("practiceTimeZone") } : {}),
       agreements: {
         accepted: fields.agreements.checked,
         termsVersion: approved.termsVersion,
@@ -284,6 +332,10 @@ form.addEventListener("submit", async event => {
       if (["invalid_phone", "phone_extension_not_supported", "unsupported_phone_country"].includes(error?.error)) {
         feedback.textContent = messages.invalidPhone;
         fields.whatsapp.focus();
+      } else if (["professional_registration_required", "practice_time_zone_required", "invalid_practice_time_zone"].includes(error?.error)) {
+        feedback.textContent = messages.invalidPractice;
+        if (!registration.disabled && !registration.value.trim()) registration.focus();
+        else if (!timeZoneLabel.hidden) timeZone.focus();
       } else if (response.status === 400 && error?.error !== "signup_agreements_outdated") {
         feedback.textContent = messages.invalidDetails;
       } else {
