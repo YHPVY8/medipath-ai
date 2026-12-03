@@ -1,5 +1,6 @@
 // Presentation translations only. Existing Flow form translations run unchanged.
 (() => {
+  if (window.MedipathLocale) return;
   // Flow has explicit localized routes; saved marketing preferences cannot override them.
   if (document.querySelector('.flow-page [data-flow-language]')) return;
   const elements = [...document.querySelectorAll('[data-family-en]')];

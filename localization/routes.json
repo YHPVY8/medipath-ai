@@ -1,0 +1,87 @@
+{
+  "/": {
+    "pt": "/",
+    "en": "/en/",
+    "es": "/es/"
+  },
+  "/flow/": {
+    "pt": "/flow/",
+    "en": "/en/flow/",
+    "es": "/es/flow/"
+  },
+  "/cases/": {
+    "pt": "/cases/",
+    "en": "/en/cases/",
+    "es": "/es/cases/"
+  },
+  "/solucoes/": {
+    "pt": "/solucoes/",
+    "en": "/en/solutions/",
+    "es": "/es/solutions/"
+  },
+  "/suporte/": {
+    "pt": "/suporte/",
+    "en": "/en/support/",
+    "es": "/es/support/"
+  },
+  "/recursos/": {
+    "pt": "/recursos/",
+    "en": "/en/resources/",
+    "es": "/es/resources/"
+  },
+  "/termos-de-uso/": {
+    "pt": "/termos-de-uso/",
+    "en": "/en/terms/",
+    "es": "/es/terms/"
+  },
+  "/politica-de-privacidade/": {
+    "pt": "/politica-de-privacidade/",
+    "en": "/en/privacy/",
+    "es": "/es/privacy/"
+  },
+  "/flow/international/": {
+    "pt": "/flow/international/",
+    "en": "/en/flow/signup/",
+    "es": "/es/flow/signup/"
+  },
+  "/comece/": {
+    "pt": "/comece/",
+    "en": "/en/get-started/",
+    "es": "/es/primeros-pasos/"
+  },
+  "/recursos/aplicativo-casos-clinicos/": {
+    "pt": "/recursos/aplicativo-casos-clinicos/",
+    "en": "/en/resources/aplicativo-casos-clinicos/",
+    "es": "/es/resources/aplicativo-casos-clinicos/"
+  },
+  "/recursos/inteligencia-artificial-medicos-aplicacoes-praticas/": {
+    "pt": "/recursos/inteligencia-artificial-medicos-aplicacoes-praticas/",
+    "en": "/en/resources/inteligencia-artificial-medicos-aplicacoes-praticas/",
+    "es": "/es/resources/inteligencia-artificial-medicos-aplicacoes-praticas/"
+  },
+  "/recursos/organizar-casos-clinicos/": {
+    "pt": "/recursos/organizar-casos-clinicos/",
+    "en": "/en/resources/organizar-casos-clinicos/",
+    "es": "/es/resources/organizar-casos-clinicos/"
+  },
+  "/recursos/organizar-documentos-pacientes/": {
+    "pt": "/recursos/organizar-documentos-pacientes/",
+    "en": "/en/resources/organizar-documentos-pacientes/",
+    "es": "/es/resources/organizar-documentos-pacientes/"
+  },
+  "/recursos/organizar-pacientes-internados/": {
+    "pt": "/recursos/organizar-pacientes-internados/",
+    "en": "/en/resources/organizar-pacientes-internados/",
+    "es": "/es/resources/organizar-pacientes-internados/"
+  },
+  "/recursos/organizar-procedimentos-medicos/": {
+    "pt": "/recursos/organizar-procedimentos-medicos/",
+    "en": "/en/resources/organizar-procedimentos-medicos/",
+    "es": "/es/resources/organizar-procedimentos-medicos/"
+  },
+  "/recursos/questionario-pre-consulta/": {
+    "pt": "/recursos/questionario-pre-consulta/",
+    "en": "/en/resources/questionario-pre-consulta/",
+    "es": "/es/resources/questionario-pre-consulta/"
+  }
+}

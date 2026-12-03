@@ -189,6 +189,8 @@
 
   function applyCommercialPricing() {
     if (!validCommercialPricing(commercialPricing)) return;
+    const practiceCountry = document.querySelector("[name=practiceCountry]");
+    if (practiceCountry && practiceCountry.value !== "BR") return;
     const pricing = commercialPricing;
     const offerVisible = pricing.effectiveLaunchOfferActive === true;
     const displayedPrice = offerVisible ? pricing.launchDisplayedPrice : pricing.standardDisplayedPrice;
@@ -403,6 +405,12 @@
     confirmation.hidden = true;
     form.hidden = false;
     setFormStatus();
+  });
+
+  window.addEventListener("medipath-pricing-display", event => {
+    if (!validCommercialPricing(event.detail)) return;
+    commercialPricing = event.detail;
+    applyCommercialPricing();
   });
 
   applyLanguage(currentLanguage);

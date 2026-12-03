@@ -1,4 +1,6 @@
 (() => {
+  const locale=document.documentElement.lang.split('-')[0];
+  const pageLabel=(n,total)=>locale==='en'?`Page ${n} of ${total}`:locale==='es'?`Página ${n} de ${total}`:`Página ${n} de ${total}`;
   const track = document.querySelector('.slides');
   const slides = [...track.children];
   const previous = document.querySelector('#previous');
@@ -18,7 +20,7 @@
     const page = Math.max(1, Math.min(slides.length, index + 1));
     progressFill.style.transform = `scaleX(${page / slides.length})`;
     progress.setAttribute('aria-valuenow', String(page));
-    progress.setAttribute('aria-valuetext', `Página ${page} de ${slides.length}`);
+    progress.setAttribute('aria-valuetext', pageLabel(page,slides.length));
     swipeCue.hidden = page !== 1;
   }
 
@@ -27,7 +29,7 @@
     updateIndicators(current);
     previous.disabled = current === 0;
     next.disabled = current === slides.length - 1;
-    status.textContent = `Página ${current + 1} de ${slides.length}`;
+    status.textContent = pageLabel(current+1,slides.length);
     slides.forEach((slide, i) => {
       slide.setAttribute('aria-hidden', String(i !== current));
       // Promote adjacent images from lazy loading before they are needed.

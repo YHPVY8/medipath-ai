@@ -1,0 +1,2756 @@
+[
+  {
+    "id": "0",
+    "pt": "html",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "1",
+    "pt": "Medipath.AI | Tecnologia para médicos que não têm tempo a perder.",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "2",
+    "pt": "Cases",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "3",
+    "pt": "Flow",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "4",
+    "pt": "Soluções",
+    "en": "Solutions",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "5",
+    "pt": "PT",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "6",
+    "pt": "EN",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "7",
+    "pt": "Informações espalhadas. Tempo perdido. Existe um jeito melhor.",
+    "en": "Scattered information. Time lost. There’s a better way.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "8",
+    "pt": "Da organização de procedimentos aos casos clínicos, a Medipath reúne ferramentas para simplificar sua rotina.",
+    "en": "From organizing procedures to managing clinical cases, Medipath brings tools together to simplify your routine.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "9",
+    "pt": "Conheça os produtos",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "10",
+    "pt": "Medipath Cases",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "11",
+    "pt": "Gratuito para médicos",
+    "en": "Free for doctors",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "12",
+    "pt": "Seus melhores casos não deveriam ficar perdidos no celular.",
+    "en": "Your best cases deserve more than a place in your camera roll.",
+    "files": [
+      "cases/index.html",
+      "index.html"
+    ]
+  },
+  {
+    "id": "13",
+    "pt": "Salve e organize o que vale a pena lembrar. Compartilhe, discuta e explore casos clínicos com outros médicos.",
+    "en": "Save and organize what is worth remembering. Share, discuss, and explore clinical cases with other doctors.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "14",
+    "pt": "Conhecer Cases",
+    "en": "Explore Cases",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "15",
+    "pt": "Medipath Flow",
+    "en": "",
+    "files": [
+      "index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "16",
+    "pt": "Menos tarefas.",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "17",
+    "pt": "Mais medicina.",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "18",
+    "pt": "Da solicitação ao procedimento concluído. Receba informações dos pacientes, organize agendamentos e acompanhe cada etapa com sua equipe.",
+    "en": "From request to completed procedure. Receive information from patients, organize scheduling, and track each step with your team.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "19",
+    "pt": "Conhecer Flow",
+    "en": "Explore Flow",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "20",
+    "pt": "14 dias de teste. Sem cartão de crédito.",
+    "en": "14-day trial. No credit card required.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "21",
+    "pt": "SOLUÇÕES SOB MEDIDA",
+    "en": "TAILORED SOLUTIONS",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "22",
+    "pt": "Sua rotina tem necessidades específicas?",
+    "en": "Does your workflow have specific needs?",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "23",
+    "pt": "Desenvolvemos soluções para processos que não se encaixam nas ferramentas tradicionais.",
+    "en": "We build solutions for workflows that don’t fit traditional tools.",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "24",
+    "pt": "Falar sobre um projeto",
+    "en": "Discuss a project",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "25",
+    "pt": "Medipath Tecnologia Ltda. · CNPJ 68.777.766/0001-10",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "26",
+    "pt": "Acompanhe a Medipath",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "27",
+    "pt": "Novidades, atualizações e dicas para aproveitar melhor a plataforma.",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "28",
+    "pt": "@medipath.ai",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "29",
+    "pt": "Recursos",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "30",
+    "pt": "Suporte",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "31",
+    "pt": "Política de Privacidade",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "32",
+    "pt": "Termos de Uso",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "33",
+    "pt": "Produtos para simplificar rotinas, organizar conhecimento e reduzir o trabalho que tira tempo da medicina. Conheça Medipath Cases e Medipath Flow.",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "34",
+    "pt": "Medipath.AI — início",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "35",
+    "pt": "Medipath.AI",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html",
+      "solucoes/index.html",
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "36",
+    "pt": "Produtos Medipath",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "37",
+    "pt": "Selecionar idioma",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "38",
+    "pt": "Meus Casos: biblioteca pessoal de casos clínicos",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "39",
+    "pt": "Grupos privados no Medipath Cases",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "40",
+    "pt": "Dashboard completo do Medipath Flow",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "41",
+    "pt": "Dashboard completo do Medipath Flow com navegação inferior: Dashboard, Pendentes, Agendados e Concluídos",
+    "en": "",
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "id": "42",
+    "pt": "Instagram Medipath",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "43",
+    "pt": "WhatsApp Medipath",
+    "en": "",
+    "files": [
+      "index.html",
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "44",
+    "pt": "Medipath Cases | Biblioteca visual de casos clínicos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "45",
+    "pt": "Entrar",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "46",
+    "pt": "Guarde o que vale a pena lembrar. Compartilhe o que vale a pena discutir.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "47",
+    "pt": "Criar conta grátis",
+    "en": "",
+    "files": [
+      "cases/index.html",
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "48",
+    "pt": "Medipath Cases é gratuito para médicos.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "49",
+    "pt": "Sua biblioteca clínica, organizada e sempre acessível.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "50",
+    "pt": "Um fluxo simples para o conhecimento clínico.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "51",
+    "pt": "Salve",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "52",
+    "pt": "Compartilhe",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "53",
+    "pt": "Descubra",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "54",
+    "pt": "Organize casos interessantes, imagens e informações clínicas em uma biblioteca privada.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "55",
+    "pt": "Crie diferentes grupos privados para equipes, especialidades, hospitais, interesses de pesquisa ou colegas selecionados.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "56",
+    "pt": "Compartilhe e discuta casos, troque comentários e mantenha a conversa clínica conectada ao caso compartilhado.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "57",
+    "pt": "Explore casos clínicos compartilhados por profissionais de diferentes especialidades.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "58",
+    "pt": "USO PROFISSIONAL",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "59",
+    "pt": "Privacidade desde a origem.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "60",
+    "pt": "Casos permanecem privados por padrão. O compartilhamento com grupos e a publicação seguem fluxos separados, com revisão de informações identificáveis e práticas alinhadas aos princípios da LGPD.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "61",
+    "pt": "Medipath Cases faz parte da Medipath.AI.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "62",
+    "pt": "Conheça a Medipath.AI",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "63",
+    "pt": "Organize, compartilhe e explore casos clínicos com outros médicos no Medipath Cases.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "64",
+    "pt": "Organize, compartilhe e explore casos clínicos com outros médicos.",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "65",
+    "pt": "Prévia do Medipath Cases",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "66",
+    "pt": "Ver tela anterior",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "67",
+    "pt": "1 de 3: Meus Casos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "68",
+    "pt": "Tela atual de Meus Casos com biblioteca pessoal, casos publicados e salvos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "69",
+    "pt": "2 de 3: Meus Grupos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "70",
+    "pt": "Tela atual de Meus Grupos com espaços privados para colaboração entre médicos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "71",
+    "pt": "3 de 3: Explorar",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "72",
+    "pt": "Tela atual de Explorar com busca, filtros e casos publicados por outros médicos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "73",
+    "pt": "Ver próxima tela",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "74",
+    "pt": "Selecionar tela do produto",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "75",
+    "pt": "Ver Meus Casos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "76",
+    "pt": "Ver Meus Grupos",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "77",
+    "pt": "Ver Explorar",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "78",
+    "pt": "Conheça o Medipath Cases",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "79",
+    "pt": "Links do ecossistema Medipath",
+    "en": "",
+    "files": [
+      "cases/index.html"
+    ]
+  },
+  {
+    "id": "80",
+    "pt": "Medipath.AI | Soluções para processos da prática médica",
+    "en": "",
+    "files": [
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "81",
+    "pt": "O trabalho muda. Seus processos podem evoluir.",
+    "en": "Work changes. Your workflows can evolve.",
+    "files": [
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "82",
+    "pt": "Soluções sob medida para necessidades reais da prática médica.",
+    "en": "Tailored solutions for the real needs of medical practice.",
+    "files": [
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "83",
+    "pt": "Quando uma planilha, um formulário ou uma conversa de WhatsApp já não dá conta da operação, vale repensar o processo. Desenvolvemos ferramentas focadas no que sua equipe precisa resolver.",
+    "en": "When a spreadsheet, a form, or a WhatsApp conversation can no longer support your operation, it is time to rethink the workflow. We develop tools focused on what your team needs to solve.",
+    "files": [
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "84",
+    "pt": "Soluções sob medida para planilhas, formulários e processos fragmentados na saúde. Converse com a Medipath sobre as necessidades da sua equipe.",
+    "en": "",
+    "files": [
+      "solucoes/index.html"
+    ]
+  },
+  {
+    "id": "85",
+    "pt": "Suporte — Medipath.AI",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "86",
+    "pt": "Voltar ao site",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "87",
+    "pt": "Central de ajuda",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "88",
+    "pt": "Suporte Medipath.AI",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "89",
+    "pt": "Precisa de ajuda com sua conta, assinatura ou uso da plataforma? Entre em contato com nossa equipe.",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "90",
+    "pt": "Email",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "91",
+    "pt": "Fale com nossa equipe por email",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "92",
+    "pt": "Envie sua dúvida e responderemos pelo endereço informado.",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "93",
+    "pt": "WhatsApp",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "94",
+    "pt": "Converse pelo WhatsApp",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "95",
+    "pt": "Use o canal oficial do Medipath.AI para falar com nossa equipe.",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "96",
+    "pt": "Falar pelo WhatsApp",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "97",
+    "pt": "Em evolução",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "98",
+    "pt": "Em breve, esta área também reunirá perguntas frequentes, guias e vídeos de ajuda.",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "99",
+    "pt": "Canais oficiais de suporte do Medipath.AI.",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "100",
+    "pt": "Medipath.AI — página inicial",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "101",
+    "pt": "Canais de suporte",
+    "en": "",
+    "files": [
+      "suporte/index.html"
+    ]
+  },
+  {
+    "id": "102",
+    "pt": "Recursos para organizar a rotina médica | Medipath",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "103",
+    "pt": "RECURSOS MEDIPATH",
+    "en": "",
+    "files": [
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "104",
+    "pt": "Organização prática para a rotina médica.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "105",
+    "pt": "Guias para estruturar trabalhos que costumam se perder entre mensagens, planilhas, arquivos e memória — sem transformar a rotina em mais uma tarefa administrativa.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "106",
+    "pt": "INTELIGÊNCIA ARTIFICIAL",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "107",
+    "pt": "Inteligência artificial para médicos: aplicações práticas além do diagnóstico",
+    "en": "",
+    "files": [
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "108",
+    "pt": "Veja o que você pode testar com IA na rotina médica e quando precisa de integração, com exemplos práticos e cuidados de privacidade e revisão.",
+    "en": "",
+    "files": [
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "109",
+    "pt": "FLOW",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "110",
+    "pt": "Como organizar pacientes internados",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "111",
+    "pt": "Pendências, localização, horários, status e coordenação da equipe.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "112",
+    "pt": "Como organizar procedimentos médicos",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "113",
+    "pt": "Autorizações, agenda, anexos e acompanhamento até a conclusão.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "114",
+    "pt": "Como organizar documentos de pacientes",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "115",
+    "pt": "PDFs, exames e imagens ligados ao fluxo correto.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "116",
+    "pt": "Questionário pré-consulta",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "117",
+    "pt": "Coleta estruturada antes da consulta, procedimento ou retorno.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "118",
+    "pt": "CASES",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "119",
+    "pt": "Como organizar casos clínicos",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "120",
+    "pt": "Uma biblioteca privada para salvar, organizar e revisitar casos.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "121",
+    "pt": "Aplicativo para casos clínicos",
+    "en": "",
+    "files": [
+      "recursos/index.html",
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "122",
+    "pt": "O que avaliar em uma ferramenta privada e feita para médicos.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "123",
+    "pt": "Medipath Tecnologia Ltda.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "124",
+    "pt": "Privacidade",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "125",
+    "pt": "Termos",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "126",
+    "pt": "Guias práticos para organizar pacientes, procedimentos, documentos, questionários e uma biblioteca privada de casos clínicos.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "127",
+    "pt": "Guias práticos sobre fluxos médicos e organização de casos clínicos.",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "128",
+    "pt": "Produtos",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "129",
+    "pt": "Guias Medipath",
+    "en": "",
+    "files": [
+      "recursos/index.html"
+    ]
+  },
+  {
+    "id": "130",
+    "pt": "Aplicativo para organizar casos clínicos: o que avaliar | Medipath",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "131",
+    "pt": "CASES · GUIA PRÁTICO",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "132",
+    "pt": "Aplicativo para casos clínicos: o que um médico deve avaliar",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "133",
+    "pt": "Uma ferramenta útil não começa pelo feed. Ela começa pela capacidade de guardar um caso com contexto, reencontrá-lo e construir uma biblioteca pessoal que continue valiosa sem depender de outros usuários.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "134",
+    "pt": "Privado por padrão",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "135",
+    "pt": "Salvar um caso deve ser diferente de publicá-lo. Procure uma ferramenta em que o conteúdo permaneça privado por padrão e qualquer compartilhamento seja uma ação consciente. Isso reduz o risco de transformar uma etapa de organização pessoal em exposição involuntária.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "136",
+    "pt": "Estrutura suficiente para reencontrar",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "137",
+    "pt": "Fotos isoladas no rolo da câmera são difíceis de recuperar. O aplicativo deve permitir título, descrição, temas, especialidades ou hashtags, além de busca. A estrutura precisa ajudar sem tornar o registro tão demorado que o médico deixe de usá-lo.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "138",
+    "pt": "Fluxo recomendado",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "139",
+    "pt": "Avalie a ferramenta nesta ordem: privacidade, organização, recuperação, revisão de identidade e só então publicação e interação.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "140",
+    "pt": "Revisão de informações identificáveis",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "141",
+    "pt": "A tecnologia pode apoiar a revisão, mas a responsabilidade não desaparece. Verifique se o fluxo incentiva a remover nomes, números, datas, etiquetas e elementos visuais identificáveis. Considere políticas institucionais, consentimento quando aplicável e minimização de dados.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "142",
+    "pt": "Acesso nos momentos certos",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "143",
+    "pt": "A biblioteca precisa estar disponível quando surge um caso e quando você deseja consultá-lo. Avalie experiência móvel, busca, organização de imagens e clareza para distinguir conteúdo privado, conteúdo compartilhado em grupo e conteúdo publicado.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "144",
+    "pt": "Publicação e discussão como escolha",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "145",
+    "pt": "Descobrir casos de outros médicos e discutir pode enriquecer o aprendizado, mas não deve ser obrigatório para obter valor. A progressão saudável é salvar, organizar e revisitar; depois publicar casos selecionados, descobrir e discutir quando houver intenção.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "146",
+    "pt": "Como o Medipath Cases se encaixa",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "147",
+    "pt": "O Medipath Cases foi construído com uma biblioteca clínica privada como núcleo. O médico pode organizar seu próprio acervo e, opcionalmente, compartilhar em grupos ou publicar casos selecionados para descoberta e discussão profissional.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "148",
+    "pt": "Importante",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "149",
+    "pt": "O conteúdo deste guia trata de organização de trabalho profissional. Não oferece orientação médica a pacientes e não substitui prontuário, políticas institucionais ou obrigações legais aplicáveis.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "150",
+    "pt": "Experimente uma biblioteca privada de casos no Medipath Cases.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "151",
+    "pt": "Salve, organize e revisite seus casos. Publicar e discutir continua sendo opcional.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "152",
+    "pt": "Continue lendo",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "153",
+    "pt": "Organizar casos clínicos",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "154",
+    "pt": "Saiba o que procurar em um aplicativo para casos clínicos: biblioteca privada, estrutura, busca, privacidade, revisão e publicação opcional.",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "155",
+    "pt": "Navegação",
+    "en": "",
+    "files": [
+      "recursos/aplicativo-casos-clinicos/index.html",
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html",
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "156",
+    "pt": "Inteligência artificial para médicos: usos além do diagnóstico",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "157",
+    "pt": "A confirmação do hospital ficou no WhatsApp. O pedido está em PDF, a autorização chegou por outro canal e a secretária precisa reunir tudo antes de agendar. Entre atendimentos, você responde novamente à mesma dúvida e procura uma informação espalhada entre documentos e sistemas.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "158",
+    "pt": "A inteligência artificial para médicos também pode ajudar nesse trabalho ao redor da consulta. Há tarefas que você consegue experimentar hoje, sem dados de pacientes. Outras, como organizar solicitações automaticamente ou atualizar sistemas, dependem de uma implantação mais cuidadosa.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "159",
+    "pt": "O que você pode começar a testar hoje",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "160",
+    "pt": "Assistentes de texto como",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "161",
+    "pt": "Gemini",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "162",
+    "pt": "e",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "163",
+    "pt": "Claude",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "164",
+    "pt": "podem ajudar a escrever, organizar e resumir materiais. Para os primeiros testes, escolha conteúdo público sem dados pessoais, exemplos fictícios ou informações administrativas não confidenciais. Esses usos não pressupõem aprovação da ferramenta para receber registros de pacientes.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "165",
+    "pt": "Organizar anotações e criar checklists",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "166",
+    "pt": "Depois de uma reunião, sobram tópicos sobre recebimento de solicitações, conferência de documentos e divisão de tarefas. A IA pode transformar essas notas em um rascunho de checklist ou procedimento operacional.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "167",
+    "pt": "Um pedido possível: “Organize estas anotações em etapas e responsáveis. Marque o que precisa de esclarecimento e não acrescente regras”.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "168",
+    "pt": "A equipe confere se a sequência corresponde ao trabalho real e resolve as lacunas. É um teste simples, com um resultado que pode ser comparado diretamente às anotações originais.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "169",
+    "pt": "Preparar respostas administrativas",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "170",
+    "pt": "Horário, endereço, canais de contato e documentos necessários geram perguntas repetidas. A partir de informações aprovadas, a IA pode preparar modelos de resposta para a recepção.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "171",
+    "pt": "Peça versões curtas e claras, com indicação de quando encaminhar a conversa a uma pessoa. Confira se a ferramenta inventou condições de agendamento ou informações sobre o serviço.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "172",
+    "pt": "Comece usando os modelos manualmente. Responder automaticamente exige outros cuidados: uma dúvida sobre estacionamento pode seguir uma resposta padronizada; uma pergunta sobre suspensão de medicamento precisa chegar ao profissional responsável.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "173",
+    "pt": "Organizar material de estudo",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "174",
+    "pt": "Você separou artigos para uma discussão e precisa comparar objetivos, métodos e limitações. Um assistente pode montar uma tabela a partir dos textos fornecidos, indicando a origem de cada informação.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "175",
+    "pt": "Peça que sinalize o que não encontrou. Depois, abra as fontes e confira os trechos relevantes: a síntese pode omitir ressalvas ou apresentar uma conclusão mais forte que a do artigo.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "176",
+    "pt": "Esse teste ajuda a avaliar a ferramenta sem conectá-la a sistemas internos. Já pesquisar uma biblioteca institucional com documentos restritos exige controle de acesso.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "177",
+    "pt": "Quando a IA exige uma solução integrada",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "178",
+    "pt": "Extrair informações de pedidos e documentos",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "179",
+    "pt": "Uma solução preparada para essa finalidade poderia receber um PDF e apresentar um rascunho com campos administrativos: procedimento solicitado, data do documento e informações que precisam de confirmação.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "180",
+    "pt": "Se aparecer “hospital não localizado”, a equipe deve conferir o original. O campo pode estar ausente, ilegível ou ter sido interpretado incorretamente.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "181",
+    "pt": "Para colocar isso em funcionamento, é necessário relacionar o documento ao paciente e ao procedimento certos, validar a extração e definir onde o resultado será salvo. Um pedido também não pode ser confundido com uma autorização concedida.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "182",
+    "pt": "Coordenar pendências entre médico e secretária",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "183",
+    "pt": "Uma ferramenta integrada poderia reunir solicitações incompletas e preparar uma lista de ações: confirmar hospital, conferir documento ou esclarecer uma informação com o médico.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "184",
+    "pt": "Regras fixas já resolvem parte desse trabalho. A IA pode acrescentar valor quando é preciso interpretar texto livre, desde que a equipe consiga consultar a fonte e corrigir a interpretação.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "185",
+    "pt": "A implantação precisa respeitar permissões, evitar tarefas duplicadas e preservar atualizações humanas. A lista também deve mostrar quando foi atualizada. Uma pendência administrativa, por si só, não define prioridade clínica.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "186",
+    "pt": "Antes de automatizar, vale organizar as etapas do processo. O guia sobre",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "187",
+    "pt": "procedimentos médicos do pedido à conclusão",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "188",
+    "pt": "ajuda nesse primeiro passo.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "189",
+    "pt": "O que precisa funcionar na rotina",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "190",
+    "pt": "Dados de saúde são dados pessoais sensíveis. Antes de enviá-los a uma ferramenta, é preciso avaliar finalidade, base legal, acesso, armazenamento e condições de uso pelo fornecedor, inclusive para treinamento de modelos. Pagar uma assinatura não comprova adequação à LGPD, e retirar apenas o nome não garante anonimização.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "191",
+    "pt": "Orientações da ANPD",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "192",
+    "pt": "A Resolução CFM nº 2.454/2026 estabelece responsabilidades para o uso de inteligência artificial na medicina. O médico deve avaliar criticamente as informações geradas, preservar a segurança dos dados e manter a responsabilidade pelas decisões clínicas. A norma também prevê transparência com os pacientes sobre o uso de IA, com disposições específicas para aplicações que apoiam o cuidado, o diagnóstico ou o tratamento.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "193",
+    "pt": "Texto oficial do CFM",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "194",
+    "pt": "Na operação, surgem exceções: o hospital muda o formulário, a conexão falha ou alguém corrige um registro enquanto a automação está trabalhando. A equipe precisa conhecer os limites da ferramenta, ter uma alternativa para continuar o trabalho e contar com manutenção e suporte.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "195",
+    "pt": "Por onde começar na sua rotina?",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "196",
+    "pt": "Escolha uma tarefa administrativa repetitiva e faça um teste sem dados de pacientes. Compare o resultado com seu processo atual, considerando o tempo gasto para pedir, revisar e corrigir.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "197",
+    "pt": "Combine quem aprova a saída e quais situações exigem intervenção humana. Se o teste demonstrar utilidade, avalie uma integração mais ampla. Se a revisão consumir mais esforço que a tarefa original, ajuste o escopo antes de avançar.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "198",
+    "pt": "Como a Medipath trabalha com esses desafios",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "199",
+    "pt": "A Medipath começou com uma solução sob medida para a rotina de um profissional médico. O retorno positivo ajudou a orientar a expansão para produtos e projetos voltados a outros desafios da prática médica.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "200",
+    "pt": "Na Medipath, partimos desse trabalho concreto para desenvolver ferramentas que organizam informações e conectam as etapas que médicos e equipes precisam acompanhar.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "201",
+    "pt": "O",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "202",
+    "pt": "reúne informações e documentos por procedimento e permite acompanhar pendências e agendamentos com a equipe. O",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "203",
+    "pt": "oferece organização de casos clínicos e colaboração entre médicos.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "204",
+    "pt": "Para necessidades específicas,",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "205",
+    "pt": "Soluções Sob Medida",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "206",
+    "pt": "começa pela compreensão do processo e pela avaliação do que pode ser desenvolvido ou integrado.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "207",
+    "pt": "Vale explorar Flow e Cases conforme sua rotina. Se o desafio envolve um processo próprio,",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "208",
+    "pt": "conte à Medipath onde o trabalho costuma parar",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "209",
+    "pt": ". Uma solução útil precisa facilitar o dia a dia e ter suporte para continuar funcionando.",
+    "en": "",
+    "files": [
+      "recursos/inteligencia-artificial-medicos-aplicacoes-praticas/index.html"
+    ]
+  },
+  {
+    "id": "210",
+    "pt": "Como organizar casos clínicos em uma biblioteca privada | Medipath",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "211",
+    "pt": "Como organizar casos clínicos em uma biblioteca privada",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "212",
+    "pt": "Casos interessantes costumam ficar espalhados entre fotos, apresentações, notas e pastas. Uma biblioteca pessoal transforma esse material em memória clínica consultável — mesmo que você nunca publique um caso.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "213",
+    "pt": "Comece pelo valor privado",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "214",
+    "pt": "O primeiro objetivo é conseguir guardar um caso e encontrá-lo novamente. A biblioteca deve funcionar para um único médico, sem depender de seguidores, curtidas ou atividade de outras pessoas. Publicação e discussão são possibilidades posteriores, não a razão principal para organizar o acervo.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "215",
+    "pt": "Registre uma estrutura consistente",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "216",
+    "pt": "Defina poucos campos que você usará de verdade: título descritivo, tema ou especialidade, resumo do que torna o caso relevante, imagens ou arquivos e hashtags úteis para busca. Uma estrutura repetível facilita comparar e revisitar casos meses depois.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "217",
+    "pt": "SALVAR → ORGANIZAR → REVISITAR. Só depois, quando fizer sentido: PUBLICAR → DESCOBRIR → DISCUTIR.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "218",
+    "pt": "Capture o contexto enquanto ele está claro",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "219",
+    "pt": "Ao salvar, registre por que aquele caso merece ser lembrado. Pode ser uma apresentação incomum, uma decisão técnica, um aprendizado ou uma referência para ensino. Evite depender apenas da imagem: sem contexto, ela perde grande parte do valor futuro.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "220",
+    "pt": "Proteja a identidade do paciente",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "221",
+    "pt": "Antes de armazenar ou compartilhar, revise textos, imagens e arquivos em busca de informações identificáveis. Aplique as políticas da organização, a base legal adequada e os princípios de necessidade e minimização. Publicar requer uma revisão adicional e separada do ato de salvar.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "222",
+    "pt": "Revisite ativamente",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "223",
+    "pt": "Uma biblioteca ganha valor quando participa da rotina. Use temas e hashtags consistentes, faça buscas antes de aulas ou discussões e revise grupos de casos relacionados. Ajuste a organização quando perceber que um termo não ajuda a recuperar o conteúdo.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "224",
+    "pt": "Medipath Cases como biblioteca clínica",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "225",
+    "pt": "O Medipath Cases oferece uma biblioteca privada para salvar e organizar casos. Quando desejar, o médico pode selecionar casos para publicar, descobrir material compartilhado e participar de discussões. O valor privado vem primeiro.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "226",
+    "pt": "Comece sua biblioteca clínica privada no Medipath Cases.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "227",
+    "pt": "Organizar documentos de pacientes",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "228",
+    "pt": "Um método para salvar, organizar e revisitar casos clínicos em uma biblioteca privada, com publicação opcional apenas quando fizer sentido.",
+    "en": "",
+    "files": [
+      "recursos/organizar-casos-clinicos/index.html"
+    ]
+  },
+  {
+    "id": "229",
+    "pt": "Como organizar documentos de pacientes no fluxo | Medipath",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "230",
+    "pt": "FLOW · GUIA PRÁTICO",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "231",
+    "pt": "Como organizar documentos de pacientes dentro do fluxo de trabalho",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "232",
+    "pt": "O risco não está apenas em perder um arquivo. Está em encontrar o PDF certo sem saber a qual pendência ele pertencia, ou receber a imagem em um celular enquanto o restante da equipe trabalha em outro lugar.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "233",
+    "pt": "Organize pelo contexto, não só por pastas",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "234",
+    "pt": "Uma pasta com o nome do paciente ainda exige que a equipe descubra por que cada arquivo foi enviado. O documento se torna realmente útil quando fica associado ao paciente, ao procedimento ou à tarefa que motivou sua coleta.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "235",
+    "pt": "Crie um ponto de entrada previsível",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "236",
+    "pt": "Informações continuarão chegando por WhatsApp, e-mail, câmera ou computador. Defina uma rotina para transferir o material relevante ao fluxo correto assim que ele for recebido. O canal de chegada não deve se tornar o arquivo permanente da equipe.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "237",
+    "pt": "Pergunte sempre: este arquivo pertence a qual paciente, a qual etapa e a qual próxima ação?",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "238",
+    "pt": "Registre o mínimo que permite reencontrar",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "239",
+    "pt": "Paciente e procedimento ou acompanhamento relacionado.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "240",
+    "pt": "Tipo do material: exame, imagem, PDF ou outro anexo.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "241",
+    "pt": "Data ou etapa a que o arquivo se refere.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "242",
+    "pt": "Nota curta explicando o que precisa ser revisto.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "243",
+    "pt": "Status da pendência ligada ao documento.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "244",
+    "pt": "Evite cópias sem controle",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "245",
+    "pt": "Baixar o mesmo arquivo em vários dispositivos cria versões difíceis de distinguir. Sempre que possível, mantenha uma referência compartilhada dentro do fluxo e controle o acesso conforme a função da equipe. Remova cópias locais que já não sejam necessárias segundo as práticas da organização.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "246",
+    "pt": "Documentos não substituem o registro clínico",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "247",
+    "pt": "Anexos apoiam uma ação, mas não explicam sozinhos a decisão ou o acompanhamento. Mantenha notas claras e use o sistema apropriado para as obrigações de prontuário. A organização operacional deve complementar, e não se apresentar como, um prontuário eletrônico.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "248",
+    "pt": "O papel do Medipath Flow",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "249",
+    "pt": "No Medipath Flow, PDFs, imagens, exames e outros anexos podem ficar conectados ao paciente e ao fluxo em andamento. Isso facilita a revisão por médico e secretária sem transformar o produto em um gerenciador documental genérico.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "250",
+    "pt": "Mantenha anexos e pendências no mesmo contexto com o Medipath Flow.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "251",
+    "pt": "Estruture pendências, agenda, notas e anexos em um fluxo compartilhado com sua equipe.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "252",
+    "pt": "Começar teste gratuito",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/organizar-procedimentos-medicos/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "253",
+    "pt": "Organizar procedimentos médicos",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html",
+      "recursos/organizar-pacientes-internados/index.html",
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "254",
+    "pt": "Veja como manter PDFs, exames, imagens e anexos associados ao paciente e à etapa correta, mesmo quando chegam por WhatsApp ou dispositivos diferentes.",
+    "en": "",
+    "files": [
+      "recursos/organizar-documentos-pacientes/index.html"
+    ]
+  },
+  {
+    "id": "255",
+    "pt": "Como organizar pacientes internados e pendências | Medipath",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "256",
+    "pt": "Como organizar pacientes internados sem depender da memória",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "257",
+    "pt": "Quando cada atualização chega por um canal diferente, acompanhar internações exige reconstruir o contexto antes de decidir o próximo passo. Uma organização simples começa pelo trabalho pendente — não por mais uma lista solta.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "258",
+    "pt": "O problema não é apenas ter uma lista de pacientes",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "259",
+    "pt": "Uma lista com nomes ajuda pouco se não mostra onde o paciente está, o que precisa acontecer, quando deve acontecer e quem ficou responsável. Mensagens no WhatsApp podem registrar uma atualização, mas a conversa logo segue. Anotações pessoais e planilhas completam partes do quadro, sem formar uma visão operacional única.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "260",
+    "pt": "Comece pela próxima ação",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "261",
+    "pt": "Para cada paciente internado, registre uma pendência clara e acionável. “Avaliar novamente às 17h” é mais útil do que “acompanhar”. Associe hospital, unidade ou quarto quando isso fizer parte da rotina; inclua data e hora; e use um status curto que indique se o item está pendente, agendado, concluído ou cancelado.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "262",
+    "pt": "Pendente → agendado → concluído ou cancelado. A cada mudança, atualize a mesma referência em vez de criar uma nova lista.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "263",
+    "pt": "Um conjunto mínimo de informações",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "264",
+    "pt": "Paciente e local da internação.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "265",
+    "pt": "Próxima ação, data e horário.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "266",
+    "pt": "Status visível para quem acompanha o caso.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "267",
+    "pt": "Notas clínicas relevantes para executar a tarefa.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "268",
+    "pt": "Notas internas para a coordenação entre médico e secretária.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "269",
+    "pt": "Documentos ou imagens necessários para aquela etapa.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "270",
+    "pt": "Separe contexto clínico de coordenação operacional",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "271",
+    "pt": "A equipe precisa compartilhar contexto suficiente para executar o fluxo, sem misturar orientações administrativas com observações clínicas. Uma nota interna pode indicar que falta confirmar um horário; uma nota clínica registra o que precisa ser revisto. Essa separação reduz dúvidas e deixa a atualização mais rápida.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "272",
+    "pt": "Revise por status e horário",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "273",
+    "pt": "Uma rotina curta no início e no fim do período ajuda a identificar atrasos e mudanças. Veja primeiro o que está pendente, depois o que já está agendado e, por fim, confirme o que foi concluído ou cancelado. O histórico deve permitir retomar o caso sem procurar novamente em várias conversas.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "274",
+    "pt": "Onde o Medipath Flow entra",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "275",
+    "pt": "O Medipath Flow organiza pacientes e ações por status, data, horário e localização, mantendo notas e anexos conectados ao fluxo. Médico e secretária trabalham sobre a mesma referência operacional. O Flow não substitui prontuário eletrônico: ele estrutura o acompanhamento do trabalho que precisa acontecer.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "276",
+    "pt": "Organize as pendências da sua rotina no Medipath Flow.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "277",
+    "pt": "Um método prático para organizar pacientes internados, pendências, hospital, horários, status, notas e coordenação entre médico e secretária.",
+    "en": "",
+    "files": [
+      "recursos/organizar-pacientes-internados/index.html"
+    ]
+  },
+  {
+    "id": "278",
+    "pt": "Como organizar procedimentos médicos | Medipath",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "279",
+    "pt": "Como organizar procedimentos médicos do pedido à conclusão",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "280",
+    "pt": "Um procedimento pode depender de autorização, documentos, disponibilidade do hospital, confirmação do paciente e coordenação da equipe. O fluxo fica frágil quando cada etapa vive em um lugar diferente.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "281",
+    "pt": "Transforme cada procedimento em um fluxo",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "282",
+    "pt": "Em vez de manter listas independentes para pedidos, autorizações e agenda, trate cada procedimento como um registro que avança por etapas. O registro deve mostrar o que falta agora, quais documentos já chegaram e qual foi a última atualização.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "283",
+    "pt": "Defina estados que correspondam ao trabalho real",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "284",
+    "pt": "Uma estrutura simples pode começar com pendente, agendado, concluído e cancelado. A pendência pode indicar o motivo — autorização, documento, confirmação ou definição de data — sem criar dezenas de categorias. O status principal precisa responder rapidamente onde concentrar a atenção.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "285",
+    "pt": "Uma boa fila mostra o que está parado, por quê, quem atua agora e quando o item deve voltar à atenção.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "286",
+    "pt": "Informações essenciais no mesmo contexto",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "287",
+    "pt": "Paciente e procedimento planejado.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "288",
+    "pt": "Hospital ou local, data e horário quando definidos.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "289",
+    "pt": "Situação da autorização e próxima ação.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "290",
+    "pt": "Exames, PDFs, imagens e outros anexos relevantes.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "291",
+    "pt": "Notas clínicas e notas internas de coordenação.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "292",
+    "pt": "Responsável pelo contato ou acompanhamento.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "293",
+    "pt": "Coordene médico e secretária sem duplicar controles",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "294",
+    "pt": "Quando ambos consultam a mesma situação, a secretária pode atualizar autorizações e agenda sem pedir ao médico que reconstrua o caso. O médico acrescenta o contexto necessário e acompanha exceções. O importante é que a atualização substitua o controle paralelo, em vez de gerar mais uma planilha.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "295",
+    "pt": "Feche o ciclo",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "296",
+    "pt": "Procedimentos concluídos ou cancelados não devem permanecer misturados às pendências. Registrar o desfecho mantém a fila atual limpa e permite consultar o histórico. Se houver acompanhamento posterior, crie uma próxima ação explícita com data, em vez de deixar uma observação sem prazo.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "297",
+    "pt": "Como o Medipath Flow apoia esse trabalho",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "298",
+    "pt": "O Medipath Flow reúne status, hospital, agenda, anexos e notas em um fluxo compartilhado pela equipe. Ele ajuda a acompanhar o trabalho operacional ao redor do procedimento. Não é um prontuário eletrônico nem um sistema genérico de agenda.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "299",
+    "pt": "Leve seus procedimentos do pendente ao concluído com o Medipath Flow.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "300",
+    "pt": "Organizar pacientes internados",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "301",
+    "pt": "Organize procedimentos pendentes, autorizações, agenda, hospital, anexos, notas internas e acompanhamento entre médico e secretária.",
+    "en": "",
+    "files": [
+      "recursos/organizar-procedimentos-medicos/index.html"
+    ]
+  },
+  {
+    "id": "302",
+    "pt": "Questionário pré-consulta: como coletar informações | Medipath",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "303",
+    "pt": "Questionário pré-consulta: como coletar informações antes do atendimento",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "304",
+    "pt": "Quando a coleta começa apenas durante o atendimento, perguntas administrativas e informações previsíveis ocupam tempo da consulta. Um questionário bem planejado antecipa o que pode ser estruturado sem tentar substituir a avaliação médica.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "305",
+    "pt": "Defina a decisão que o questionário precisa apoiar",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "306",
+    "pt": "Comece pelo uso da resposta. É para preparar uma consulta, avaliar a documentação necessária para um procedimento ou organizar um retorno? Cada pergunta deve ter uma finalidade clara. Se a equipe não usa a resposta, a pergunta provavelmente não precisa estar ali.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "307",
+    "pt": "Mantenha o formulário proporcional",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "308",
+    "pt": "Formulários longos demais aumentam abandono e respostas apressadas. Agrupe perguntas por assunto, use campos objetivos quando houver opções bem definidas e reserve texto livre para o contexto que realmente exige explicação. Indique quais campos são obrigatórios.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "309",
+    "pt": "Coletar → revisar → pedir complemento, se necessário → agendar ou executar a próxima ação.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "310",
+    "pt": "O que pode ser coletado com antecedência",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "311",
+    "pt": "Informações de identificação e contato necessárias ao fluxo.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "312",
+    "pt": "Motivo do atendimento ou objetivo do envio.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "313",
+    "pt": "Respostas específicas definidas pelo médico para aquele cenário.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "314",
+    "pt": "Documentos, exames, imagens ou PDFs solicitados.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "315",
+    "pt": "Confirmações que ajudem a equipe a preparar a próxima etapa.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "316",
+    "pt": "Prepare a revisão pela equipe",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "317",
+    "pt": "Receber respostas não basta: alguém precisa saber que chegaram e o que fazer depois. Conecte a submissão a uma pendência, defina quem revisa e registre se o item foi agendado, concluído ou precisa de complemento.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "318",
+    "pt": "Cuide da linguagem e da privacidade",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "319",
+    "pt": "Explique por que as informações são solicitadas e limite a coleta ao necessário. O questionário não deve oferecer diagnóstico automático nem orientação médica ao paciente. Questões urgentes precisam seguir os canais assistenciais definidos pela organização.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "320",
+    "pt": "Questionários no Medipath Flow",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "321",
+    "pt": "O Medipath Flow permite criar questionários personalizáveis na Presença Online e receber respostas e anexos conectados ao fluxo da equipe. Assim, médico e secretária revisam o material no contexto correto antes da consulta, procedimento ou acompanhamento.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "322",
+    "pt": "Crie questionários alinhados ao seu fluxo com o Medipath Flow.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  },
+  {
+    "id": "323",
+    "pt": "Estruture questionários personalizáveis antes de consultas, procedimentos e retornos, reduzindo coleta repetitiva e centralizando as respostas no fluxo.",
+    "en": "",
+    "files": [
+      "recursos/questionario-pre-consulta/index.html"
+    ]
+  }
+]

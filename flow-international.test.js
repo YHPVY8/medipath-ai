@@ -29,7 +29,7 @@ test("localized pages are crawlable HTML with reciprocal alternates and unique t
 test("Brazilian Flow presents App Store and Web App access while preserving signup and login routes", () => {
   const baseline = execFileSync("git", ["show", "49112a158aade875c6da51267067ff5ca17dcac9:flow/index.html"], { encoding: "utf8" });
   const current = read("/flow/");
-  const form = html => html.match(/<form class="access-form trial-signup-form"[\s\S]*?<\/form>/)?.[0];
+  const form = html => html.match(/<form class="access-form trial-signup-form" id="trial-signup-form"[\s\S]*?<\/form>/)?.[0];
   const hero = html => html.match(/<section class="section flow-intro"[\s\S]*?<\/section>/)?.[0];
   const footer = current.match(/<footer[\s\S]*?<\/footer>/)?.[0];
   assert.ok(footer, "Brazilian Flow footer remains present");
@@ -39,7 +39,8 @@ test("Brazilian Flow presents App Store and Web App access while preserving sign
   }
   assert.equal((current.match(/data-flow-language/g) || []).length, 1, "header language selector remains available");
   assert.equal(form(current), form(baseline), "signup fields, validation, and submit markup stay unchanged");
-  assert.doesNotMatch(current, /data-country-pricing|flow-country-pricing|País de atuação|Selecionar país|Selecione seu país de atuação/, "the Brazilian landing page has no country-selection section or integration");
+  assert.equal((current.match(/name="practiceCountry"/g) || []).length, 1, "all locales reuse one practice-country control");
+  assert.doesNotMatch(current, /data-country-pricing|flow-country-pricing/, "no duplicate legacy country-selection section");
   assert.equal((current.match(/class="flow-app-store-badge/g) || []).length, 1, "exactly one App Store badge is rendered");
   assert.doesNotMatch(form(current), /flow-app-store-badge/, "badge is outside the signup form");
   const currentHero = hero(current);
@@ -106,7 +107,7 @@ test("Flow language selectors stay compact, accessible, and on the existing rout
   ];
   for (const [route, label, selected, selectedName] of expected) {
     const html = read(route);
-    assert.ok(html.includes('<link rel="stylesheet" href="/flow-international.css?v=20261111-flow-locale">'));
+    assert.ok(html.includes('<link rel="stylesheet" href="/flow-international.css?v=20261203-global">'));
     assert.equal((html.match(/data-flow-language/g) || []).length, 1);
     assert.match(html, new RegExp(`<select aria-label="${label}" data-flow-language>`));
     assert.match(html, /<span class="sr-only">/);

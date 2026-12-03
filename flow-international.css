@@ -37,3 +37,7 @@
  .flow-page .flow-language-control { grid-column:2; grid-row:2; order:initial; margin-left:auto; }
  .flow-page .flow-language-control select { min-height:44px; font-size:.76rem; }
 }
+
+/* The existing App Store control stays visible, without claiming unsupported availability. */
+.flow-app-store-badge[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+[data-brazil-pricing][hidden],[data-international-pricing][hidden]{display:none!important}

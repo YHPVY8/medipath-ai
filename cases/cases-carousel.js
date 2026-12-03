@@ -10,7 +10,10 @@
   const previous = carousel.querySelector("[data-carousel-previous]");
   const next = carousel.querySelector("[data-carousel-next]");
   const caption = carousel.querySelector("[data-carousel-caption]");
-  const captions = [
+  const captions = ({
+    en: ["Your clinical library, organized and always accessible.","Share cases in private spaces with selected doctors.","Discover cases shared by other doctors."],
+    es: ["Tu biblioteca clínica, organizada y siempre accesible.","Comparte casos en espacios privados con médicos seleccionados.","Descubre casos compartidos por otros médicos."],
+  })[document.documentElement.lang.split("-")[0]] || [
     "Sua biblioteca clínica, organizada e sempre acessível.",
     "Compartilhe casos em espaços privados com médicos selecionados.",
     "Descubra casos compartilhados por outros médicos.",
