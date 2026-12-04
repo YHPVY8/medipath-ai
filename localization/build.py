@@ -5,6 +5,10 @@ from urllib.parse import urljoin,urlsplit,urlunsplit
 from bs4 import BeautifulSoup,Comment,Doctype
 HOST='https://medipath-ai.com'
 copy=json.loads(Path('localization/copy.json').read_text())
+cases_availability = {
+ 'en': 'Medipath Cases is coming soon in English. Check back for updates.',
+ 'es': 'Medipath Cases estará disponible próximamente en español. Vuelve pronto para conocer las novedades.',
+}
 norm=lambda t:re.sub(r'\s+',' ',str(t)).strip()
 files=['index.html','cases/index.html','solucoes/index.html','suporte/index.html','recursos/index.html','comece/index.html']+[str(p) for p in sorted(Path('recursos').glob('*/index.html'))]
 routes={'/':{'pt':'/','en':'/en/','es':'/es/'},'/flow/':{'pt':'/flow/','en':'/en/flow/','es':'/es/flow/'},'/cases/':{'pt':'/cases/','en':'/en/cases/','es':'/es/cases/'},'/solucoes/':{'pt':'/solucoes/','en':'/en/solutions/','es':'/es/solutions/'},'/suporte/':{'pt':'/suporte/','en':'/en/support/','es':'/es/support/'},'/recursos/':{'pt':'/recursos/','en':'/en/resources/','es':'/es/resources/'},'/termos-de-uso/':{'pt':'/termos-de-uso/','en':'/en/terms/','es':'/es/terms/'},'/politica-de-privacidade/':{'pt':'/politica-de-privacidade/','en':'/en/privacy/','es':'/es/privacy/'}}
@@ -44,6 +48,16 @@ for f in files:
    for a in ['data-family-en','data-i18n','data-i18n-aria']:e.attrs.pop(a,None)
   for e in s.select('script[src]'):
    if e['src'].split('?')[0] in ['/family.js','/site-i18n.js']:e.decompose()
+  if base == '/cases/':
+   lead = s.select_one('.hero-copy .lead')
+   notice = s.new_tag('p', attrs={'class': 'cases-availability'})
+   notice.string = cases_availability[lang]
+   lead.insert_after('\n', notice)
+  if base in {'/', '/solucoes/'}:
+   # Retain the released static link on pages that do not load site-i18n.js.
+   footer_contact = s.select_one('footer .footer-whatsapp[href="#"]')
+   if footer_contact:
+    footer_contact['href'] = 'https://wa.me/5581986990144'
   canonical=s.select_one('link[rel=canonical]')
   if canonical:canonical['href']=HOST+routes[base][lang]
   for e in s.select('meta[property="og:url"]'):e['content']=HOST+routes[base][lang]

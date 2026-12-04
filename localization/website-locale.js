@@ -94,16 +94,19 @@
   const write=(key,value)=>{try{localStorage.setItem(key,value);}catch{}};
   const path=location.pathname.endsWith('/')?location.pathname:location.pathname+'/';
   const group=Object.values(routes).find(r=>Object.values(r).includes(path));
-  const explicit=path.startsWith('/en/')?'en':path.startsWith('/es/')?'es':null;
-  const migrated=!read('medipath-language-origin')?normalize(read('medipath-language')):null;
-  let preference=normalize(read('medipath-explicit-language'))||migrated;
+  const routeLocale=path.startsWith('/en/')?'en':path.startsWith('/es/')?'es':null;
+  const savedPreference=normalize(read('medipath-explicit-language'));
+  const legacy=!savedPreference&&!read('medipath-language-origin')?normalize(read('medipath-language')):null;
+  // The old site stored its default PT on load, in the same key as manual choices.
+  // An unmarked PT value is ambiguous. Leave it in storage but do not promote it.
+  const migrated=legacy==='pt'?null:legacy;
+  let preference=savedPreference||migrated;
   if(migrated)write('medipath-explicit-language',migrated);
   write('medipath-language-origin',preference?'manual':'auto');
   const portuguese=new Set(['BR','PT','AO','MZ','CV','GW','ST','TL','GQ']);
   const spanish=new Set(['ES','MX','AR','BO','CL','CO','CR','CU','DO','EC','SV','GT','HN','NI','PA','PY','PE','PR','UY','VE']);
   function languageForCountry(country){return portuguese.has(country)?'pt':spanish.has(country)?'es':'en';}
-  let language=preference||explicit||'pt';
-  const routeLanguage=explicit||'pt';
+  const routeLanguage=routeLocale||'pt';
   if(document.documentElement.lang.split('-')[0]!==routeLanguage)
     document.documentElement.lang=routeLanguage==='pt'?'pt-BR':routeLanguage;
   // One trusted country-only request; query strings and browser languages are not country evidence.
@@ -111,7 +114,7 @@
     fetch('/api/public/visitor-country',{cache:'no-store',credentials:'same-origin'}).then(r=>r.ok?r.json():null).then(v=>/^[A-Z]{2}$/.test(v?.country||'')&&v.country!=='XX'?v.country:null).catch(()=>null),
     new Promise(resolve=>setTimeout(()=>resolve(null),1800)),
   ]);
-  const localized=(value,locale=language)=>{
+  const localized=(value,locale)=>{
     const url=new URL(value,location.origin);
     if(url.origin!==location.origin)return url;
     const candidate=url.pathname.endsWith("/")?url.pathname:url.pathname+"/";
@@ -125,7 +128,7 @@
   };
   function choose(locale){
     if(!normalize(locale))return;
-    preference=locale;language=locale;
+    preference=locale;
     write('medipath-explicit-language',locale);write('medipath-language',locale);write('medipath-language-origin','manual');
     const url=localized(location.href,locale);
     if(url.hash==='#teste-gratuito'&&locale!=='pt')url.hash='international-signup';
@@ -152,9 +155,10 @@
     }
   });
   window.MedipathLocale={language:routeLanguage,countryPromise,languageForCountry,choose};
-  if(group&&(preference||!explicit)&&!/bot|crawler|spider/i.test(navigator.userAgent)){
+  // A requested localized URL wins for this visit without changing the saved choice.
+  if(group&&!routeLocale&&!/bot|crawler|spider/i.test(navigator.userAgent)){
     const select=country=>{
-      language=normalize(read("medipath-explicit-language"))||preference||explicit||languageForCountry(country);
+      const language=normalize(read('medipath-explicit-language'))||preference||languageForCountry(country);
       const target=localized(location.href,language);
       if(target.href!==location.href)location.replace(target.href);
     };
