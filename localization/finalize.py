@@ -39,3 +39,7 @@ for p in Path('.').rglob('index.html'):
   return m.group(1)+urlunsplit(('', '',u.path,'v=20261203-global',u.fragment))+'"'
  s=re.sub(r'((?:src|href)=")([^"\n]+)"',version,s)
  p.write_text('\n'.join(line.rstrip() for line in s.splitlines())+'\n')
+
+# Apply the shared marketing footer link after localized HTML is generated.
+import runpy
+runpy.run_path('localization/about-footer.py', run_name='__main__')

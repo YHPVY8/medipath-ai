@@ -14,6 +14,7 @@ files=['index.html','cases/index.html','solucoes/index.html','suporte/index.html
 routes={'/':{'pt':'/','en':'/en/','es':'/es/'},'/flow/':{'pt':'/flow/','en':'/en/flow/','es':'/es/flow/'},'/cases/':{'pt':'/cases/','en':'/en/cases/','es':'/es/cases/'},'/solucoes/':{'pt':'/solucoes/','en':'/en/solutions/','es':'/es/solutions/'},'/suporte/':{'pt':'/suporte/','en':'/en/support/','es':'/es/support/'},'/recursos/':{'pt':'/recursos/','en':'/en/resources/','es':'/es/resources/'},'/termos-de-uso/':{'pt':'/termos-de-uso/','en':'/en/terms/','es':'/es/terms/'},'/politica-de-privacidade/':{'pt':'/politica-de-privacidade/','en':'/en/privacy/','es':'/es/privacy/'}}
 routes['/flow/international/']={'pt':'/flow/international/','en':'/en/flow/signup/','es':'/es/flow/signup/'}
 routes['/comece/']={'pt':'/comece/','en':'/en/get-started/','es':'/es/primeros-pasos/'}
+routes['/sobre/']={'pt': '/sobre/', 'en': '/en/about/', 'es': '/es/sobre/'}
 for f in files:
  path='/'+f.removesuffix('index.html')
  if path.startswith('/recursos/') and path!='/recursos/':routes[path]={l:('/'+l+'/resources/'+path[len('/recursos/'):]) if l!='pt' else path for l in ['pt','en','es']}

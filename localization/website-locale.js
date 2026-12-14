@@ -86,6 +86,11 @@
     "pt": "/recursos/questionario-pre-consulta/",
     "en": "/en/resources/questionario-pre-consulta/",
     "es": "/es/resources/questionario-pre-consulta/"
+  },
+  "/sobre/": {
+    "pt": "/sobre/",
+    "en": "/en/about/",
+    "es": "/es/sobre/"
   }
 };
   const supported=['pt','en','es'];

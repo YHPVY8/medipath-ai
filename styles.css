@@ -949,19 +949,38 @@ button:disabled {
   }
 
   .footer-primary {
-    grid-template-columns: minmax(210px, 0.8fr) minmax(260px, 1fr) minmax(300px, 1.2fr);
+    grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto auto;
     align-items: start;
   }
 
+  .footer-brand { grid-column: 1; grid-row: 1 / span 2; }
+  .footer-social { grid-column: 2; grid-row: 1; }
+  .footer-links { grid-column: 2; grid-row: 2; }
+
   .footer-social {
-    justify-self: center;
+    justify-self: start;
   }
 
   .footer-links {
-    justify-content: flex-end;
-    text-align: right;
+    justify-content: flex-start;
+    text-align: left;
   }
 }
+
+.footer-social-row {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-social-row .footer-social-link,
+.footer-social-row .footer-whatsapp {
+  flex: 0 0 auto;
+}
+
+.footer-links a { line-height: 1.5; }
 
 @media (min-width: 1040px) {
   .feature-grid {

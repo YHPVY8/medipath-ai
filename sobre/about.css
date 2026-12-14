@@ -1,0 +1,23 @@
+.about-story {
+  width: min(calc(100% - 40px), 720px);
+  margin-inline: auto;
+  padding-block: clamp(44px, 7vw, 98px);
+}
+.about-story h1 {
+  margin: 0 0 28px;
+  font-size: clamp(2rem, 4.5vw, 3.35rem);
+  line-height: 1.12;
+}
+.about-story h2 {
+  margin: 44px 0 16px;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+.about-story p {
+  margin: 0 0 20px;
+  font-size: 1.04rem;
+  line-height: 1.72;
+}
+.about-story .family-text-link {
+  margin-top: 6px;
+}

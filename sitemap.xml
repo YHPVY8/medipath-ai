@@ -41,4 +41,7 @@
 <url><loc>https://medipath-ai.com/es/resources/organizar-procedimentos-medicos/</loc></url>
 <url><loc>https://medipath-ai.com/en/resources/questionario-pre-consulta/</loc></url>
 <url><loc>https://medipath-ai.com/es/resources/questionario-pre-consulta/</loc></url>
+  <url><loc>https://medipath-ai.com/sobre/</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://medipath-ai.com/sobre/"/><xhtml:link rel="alternate" hreflang="en" href="https://medipath-ai.com/en/about/"/><xhtml:link rel="alternate" hreflang="es" href="https://medipath-ai.com/es/sobre/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://medipath-ai.com/sobre/"/></url>
+  <url><loc>https://medipath-ai.com/en/about/</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://medipath-ai.com/sobre/"/><xhtml:link rel="alternate" hreflang="en" href="https://medipath-ai.com/en/about/"/><xhtml:link rel="alternate" hreflang="es" href="https://medipath-ai.com/es/sobre/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://medipath-ai.com/sobre/"/></url>
+  <url><loc>https://medipath-ai.com/es/sobre/</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://medipath-ai.com/sobre/"/><xhtml:link rel="alternate" hreflang="en" href="https://medipath-ai.com/en/about/"/><xhtml:link rel="alternate" hreflang="es" href="https://medipath-ai.com/es/sobre/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://medipath-ai.com/sobre/"/></url>
 </urlset>
