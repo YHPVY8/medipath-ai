@@ -7,7 +7,7 @@
   const available=policy.globalAvailabilityActivated||policy.verifiedCountries.includes(country);
   badge.setAttribute('aria-disabled',String(!available));
   const trial=document.querySelector('.flow-hero-copy .flow-trial-note');
-  if(trial)trial.textContent=available?'14 dias de teste grátis nas duas opções':'14 dias de teste grátis. Sem cartão de crédito.';
+  if(trial)trial.textContent='Comece grátis. Seus três primeiros procedimentos são gratuitos.';
   if(available){badge.href=policy.globalAvailabilityActivated?policy.countryNeutralUrl:policy.brazilUrl;badge.removeAttribute('title');}
   else {badge.removeAttribute('href');badge.title=message;}
  }

@@ -39,7 +39,7 @@ async function update() {
    if(quote.websiteVisible!==true || quote.emergencyPaused || !Number.isFinite(quote.standardDisplayedPrice) || quote.standardDisplayedPrice<=0)throw Error();
    window.dispatchEvent(new CustomEvent('medipath-pricing-display',{detail:quote}));
   } else {
-   if(quote.available!==true || quote.currency!=='USD' || quote.monthlyAmountMinor!==2400 || quote.trialDays!==14)throw Error();
+   if(quote.available!==true || quote.currency!=='USD' || quote.monthlyAmountMinor!==2400 || (quote.trialDays!==14 && quote.accessModel!=="procedure_allowance"))throw Error();
    price.textContent=new Intl.NumberFormat(language,{style:'currency',currency:'USD',currencyDisplay:'code'}).format(quote.monthlyAmountMinor/100)+messages.month;
   }
  } catch { if(current===revision) price.textContent=messages.unavailable; }

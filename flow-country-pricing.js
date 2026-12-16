@@ -35,8 +35,8 @@ async function refresh(country) {
       cta.href='/flow/#teste-gratuito'; cta.textContent=copy.br;
     } else {
       const environment=(window.MEDIPATH_INTERNATIONAL??window.MEDIPATH_INTERNATIONAL_PREVIEW)?.environment??'sandbox';
-      if(offer.available!==true||offer.signupAvailable!==true||offer.currency!=='USD'||offer.monthlyAmountMinor!==2400||offer.trialDays!==14||offer.environment!==environment)return;
-      quote.textContent=`US$24/${copy.month} — Standard. 14 ${language==='en'?'days trial':language==='es'?'días de prueba':'dias de teste'}.`;
+      if(offer.available!==true||offer.signupAvailable!==true||offer.currency!=='USD'||offer.monthlyAmountMinor!==2400||(offer.trialDays!==14 && offer.accessModel!=="procedure_allowance")||offer.environment!==environment)return;
+      quote.textContent=`US$24/${copy.month} — Standard. ${offer.accessModel==='procedure_allowance'?(language==='en'?'Three free procedures':language==='es'?'Tres procedimientos gratuitos':'Três procedimentos gratuitos'):(language==='en'?'14 days trial':language==='es'?'14 días de prueba':'14 dias de teste')}.`;
       cta.href=signup?'#international-signup':`/flow/international/?country=${country}`; cta.textContent=copy.signup;
     }
     cta.hidden=false;

@@ -38,21 +38,21 @@ test("Brazilian Flow presents App Store and Web App access while preserving sign
     assert.ok(footer.includes(expected), `Brazilian Flow footer retains ${expected}`);
   }
   assert.equal((current.match(/data-flow-language/g) || []).length, 1, "header language selector remains available");
-  assert.equal(form(current), form(baseline), "signup fields, validation, and submit markup stay unchanged");
+  assert.equal(form(current).replace("Comece grátis</button>", "Começar teste gratuito</button>").replace("Comece grátis. Seus três primeiros procedimentos são gratuitos. Sem cartão de crédito. Assine para criar mais procedimentos.", "14 dias gratuitos. Sem cartão de crédito. Depois, R$99/mês. Cancele quando quiser."), form(baseline), "signup fields, validation, and submit markup stay unchanged apart from approved copy");
   assert.equal((current.match(/name="practiceCountry"/g) || []).length, 1, "all locales reuse one practice-country control");
   assert.doesNotMatch(current, /data-country-pricing|flow-country-pricing/, "no duplicate legacy country-selection section");
   assert.equal((current.match(/class="flow-app-store-badge/g) || []).length, 1, "exactly one App Store badge is rendered");
   assert.doesNotMatch(form(current), /flow-app-store-badge/, "badge is outside the signup form");
   const currentHero = hero(current);
   assert.match(current, /href="\/flow-preview\.css\?v=20261111-cta-layout-fix"/, "Brazilian page requests the corrected responsive stylesheet");
-  assert.match(currentHero, /14 dias de teste grátis nas duas opções/);
+  assert.match(currentHero, /Comece grátis. Seus três primeiros procedimentos são gratuitos./);
   assert.doesNotMatch(currentHero, /data-family-en="14 days free in both options\./, "the Brazilian trial message remains Portuguese regardless of saved language preference");
   assert.ok(currentHero.indexOf("flow-app-store-badge") < currentHero.indexOf("flow-access-button"), "App Store option comes before Web App option");
   assert.match(currentHero, /href="https:\/\/apps\.apple\.com\/br\/app\/medipath-flow\/id6824710389"[^>]*target="_blank" rel="noopener noreferrer" aria-label="Baixar o Medipath Flow na App Store"/);
   assert.match(currentHero, /href="#teste-gratuito" class="button primary flow-access-button"[^>]*aria-label="Web App \/ Android \/ Computador"><span aria-hidden="true">Web App<\/span><span class="flow-access-desktop-label" aria-hidden="true">Android \/ Computador<\/span><\/a>[\s\S]*?<p class="flow-access-devices">Android \/ Computador<\/p>\s*<p class="flow-access-description">App para Android em breve<\/p>/);
   assert.doesNotMatch(currentHero, /Android app coming soon|data-family-en="Android app coming soon"/, "Brazilian Android availability text always remains in Portuguese");
   assert.doesNotMatch(currentHero, /Para iPhone|Pelo navegador|14 dias gratuitos nas duas opções|iPhone, Android ou computador|Começar teste gratuito/);
-  assert.equal((currentHero.match(/14 dias de teste grátis nas duas opções/g) || []).length, 1, "the shared trial reassurance appears once in the hero");
+  assert.equal((currentHero.match(/Comece grátis. Seus três primeiros procedimentos são gratuitos./g) || []).length, 1, "the shared trial reassurance appears once in the hero");
   assert.doesNotMatch(currentHero, /Entrar no Flow/);
   assert.match(current, /<a class="flow-header-login" href="https:\/\/app\.medipath-ai\.com\/" data-login-link/);
   assert.match(baseline, /<a href="https:\/\/app\.medipath-ai\.com\/" class="family-text-link" data-login-link/);

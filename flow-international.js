@@ -193,7 +193,7 @@ practice.addEventListener("change", async () => {
     if (request !== selection) return;
     if (offer.available !== true || offer.signupAvailable !== true || offer.environment !== environment ||
         offer.currency !== "USD" || !Number.isSafeInteger(offer.monthlyAmountMinor) || offer.monthlyAmountMinor <= 0 ||
-        (environment === "live" && offer.monthlyAmountMinor !== 2400) || offer.trialDays !== 14) throw new Error("Invalid Preview offer");
+        (environment === "live" && offer.monthlyAmountMinor !== 2400) || (offer.trialDays!==14 && offer.accessModel!=="procedure_allowance")) throw new Error("Invalid Preview offer");
     const price = new Intl.NumberFormat(language, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(offer.monthlyAmountMinor / 100);
     offerText.textContent = messages.price.replace("{price}", price);
     await loadChallenge();
@@ -204,7 +204,7 @@ practice.addEventListener("change", async () => {
     form.hidden = false;
     button.disabled = false;
     offerText.hidden = false;
-    status.textContent = environment === "live" ? messages.live : messages.preview;
+    status.textContent = offer.accessModel === "procedure_allowance" ? ({en: "Start free. Your first three procedures are on us.", es: "Empieza gratis. Tus tres primeros procedimientos son gratuitos.", "pt-BR": "Comece grátis. Seus três primeiros procedimentos são gratuitos."})[language] : environment === "live" ? messages.live : messages.preview;
     widget = window.turnstile.render(form.querySelector("[data-turnstile]"), {
       sitekey: config.turnstileSiteKey,
       action: "public_doctor_onboarding",

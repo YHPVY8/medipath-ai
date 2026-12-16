@@ -7,10 +7,10 @@
       "hero.eyebrow": "Plataforma para médicos e equipes",
       "hero.title": "Organize exames, melhore o fluxo de pacientes e simplifique a operação.",
       "hero.text": "Centralize procedimentos, receba informações com o Presença Online e reduza tarefas administrativas em um ambiente desenvolvido para dados sensíveis de saúde.",
-      "trial.eyebrow": "Teste gratuito",
-      "trial.title": "Experimente o Medipath.AI por 14 dias.",
+      "trial.eyebrow": "Comece grátis",
+      "trial.title": "Comece grátis. Seus três primeiros procedimentos são gratuitos.",
       "trial.body": "Crie sua conta e comece a organizar seus procedimentos, pacientes e Presença Online em poucos minutos.",
-      "trial.support": "14 dias gratuitos. Sem cartão de crédito. Depois, R$99/mês. Cancele quando quiser.",
+      "trial.support": "Comece grátis. Seus três primeiros procedimentos são gratuitos. Sem cartão de crédito.",
       "pricing.eyebrow": "Plano",
       "pricing.title": "Um plano simples. Tudo incluído.",
       "pricing.body": "Organize procedimentos, pacientes e sua rotina de atendimento, com Presença Online incluída.",
@@ -19,8 +19,8 @@
       "pricing.feature2": "Presença Online personalizada",
       "pricing.feature3": "Acesso para sua equipe",
       "pricing.feature4": "Backups e recursos de segurança",
-      "pricing.trial": "14 dias grátis · Sem cartão de crédito · Cancele quando quiser",
-      "pricing.cta": "Começar teste gratuito",
+      "pricing.trial": "Comece grátis. Seus três primeiros procedimentos são gratuitos.",
+      "pricing.cta": "Comece grátis",
       "pricing.clinicTitle": "Medipath para clínicas e grupos médicos",
       "pricing.chooseProfile": "Escolha seu perfil",
       "pricing.doctorPlan": "Plano individual para médicos",
@@ -45,7 +45,7 @@
       "form.whatsapp": "WhatsApp",
       "form.legalBefore": "Ao continuar, você concorda com os",
       "form.legalAnd": "e a",
-      "form.submit": "Começar teste gratuito",
+      "form.submit": "Comece grátis",
       "form.submitting": "Enviando cadastro…",
       "form.whatsappError": "Informe um celular brasileiro válido com DDD.",
       "form.error": "Não foi possível concluir o cadastro agora. Tente novamente em alguns minutos.",
@@ -66,10 +66,10 @@
       "hero.eyebrow": "Platform for doctors and teams",
       "hero.title": "Organize exams, improve patient flow, and simplify operations.",
       "hero.text": "Centralize procedures, collect information with Online Presence, and reduce administrative work in an environment designed for sensitive health data.",
-      "trial.eyebrow": "Free trial",
-      "trial.title": "Try Medipath.AI free for 14 days.",
+      "trial.eyebrow": "Start free",
+      "trial.title": "Start free. Your first three procedures are on us.",
       "trial.body": "Create your account and start organizing procedures, patients, and Online Presence in just a few minutes.",
-      "trial.support": "14 days free. No credit card required. Then R$99/month. Cancel anytime.",
+      "trial.support": "Start free. Your first three procedures are on us. No credit card required.",
       "pricing.eyebrow": "Plan",
       "pricing.title": "One simple plan. Everything included.",
       "pricing.body": "Organize procedures, patients, and your care routine, with Online Presence included.",
@@ -78,8 +78,8 @@
       "pricing.feature2": "Personalized Online Presence",
       "pricing.feature3": "Access for your team",
       "pricing.feature4": "Backups and security features",
-      "pricing.trial": "14 days free · No credit card required · Cancel anytime",
-      "pricing.cta": "Start free trial",
+      "pricing.trial": "Start free. Your first three procedures are on us.",
+      "pricing.cta": "Start free",
       "pricing.clinicTitle": "Medipath for clinics and medical groups",
       "pricing.chooseProfile": "Choose your profile",
       "pricing.doctorPlan": "Individual plan for doctors",
@@ -104,7 +104,7 @@
       "form.whatsapp": "WhatsApp",
       "form.legalBefore": "By continuing, you agree to the",
       "form.legalAnd": "and",
-      "form.submit": "Start free trial",
+      "form.submit": "Start free",
       "form.submitting": "Sending signup…",
       "form.whatsappError": "Enter a valid Brazilian mobile number with area code.",
       "form.error": "We could not complete your signup right now. Please try again in a few minutes.",
@@ -143,7 +143,7 @@
     : {};
   const turnstileSlot = document.querySelector("[data-turnstile-slot]");
   const embeddedGlobal = Boolean(form?.closest('[data-brazil-inline]'));
-  copy.es = {"form.submitting":"Enviando registro…", "form.submit":"Comenzar prueba gratuita", "form.whatsappError":"Introduce un teléfono brasileño válido con código de área.", "form.error":"No pudimos completar el registro. Inténtalo de nuevo en unos minutos.", "form.turnstileRequired":"Completa la verificación de seguridad para continuar.", "form.turnstileError":"La verificación de seguridad ha caducado. Inténtalo de nuevo."};
+  copy.es = {"form.submitting":"Enviando registro…", "form.submit":"Empieza gratis", "form.whatsappError":"Introduce un teléfono brasileño válido con código de área.", "form.error":"No pudimos completar el registro. Inténtalo de nuevo en unos minutos.", "form.turnstileRequired":"Completa la verificación de seguridad para continuar.", "form.turnstileError":"La verificación de seguridad ha caducado. Inténtalo de nuevo."};
   let currentLanguage = document.documentElement.lang.startsWith("en") ? "en" : document.documentElement.lang === "es" ? "es" : "pt";
   let turnstileToken = "";
   let turnstileWidgetId = null;
@@ -196,15 +196,17 @@
     const displayedPrice = offerVisible ? pricing.launchDisplayedPrice : pricing.standardDisplayedPrice;
     const month = currentLanguage === "pt" ? "por mês" : currentLanguage === "es" ? "al mes" : "per month";
     const standardPrefix = currentLanguage === "pt" ? "Preço padrão" : currentLanguage === "es" ? "Precio estándar" : "Standard price";
-    const trialSummary = currentLanguage === "pt"
+    const free = pricing.accessModel === "procedure_allowance";
+    const freeCopy = ({pt: 'Comece grátis. Seus três primeiros procedimentos são gratuitos.', en: 'Start free. Your first three procedures are on us.', es: 'Empieza gratis. Tus tres primeros procedimientos son gratuitos.'})[currentLanguage];
+    const trialSummary = free ? freeCopy : currentLanguage === "pt"
       ? `${pricing.trialDays} dias grátis · Sem cartão de crédito · Cancele quando quiser`
       : currentLanguage === "es" ? `${pricing.trialDays} días gratis · Sin tarjeta de crédito · Cancela cuando quieras`
       : `${pricing.trialDays} days free · No credit card required · Cancel anytime`;
-    const trialTitle = currentLanguage === "pt"
+    const trialTitle = free ? freeCopy : currentLanguage === "pt"
       ? `Experimente o Medipath.AI por ${pricing.trialDays} dias.`
       : currentLanguage === "es" ? `Prueba Medipath.AI gratis durante ${pricing.trialDays} días.`
       : `Try Medipath.AI free for ${pricing.trialDays} days.`;
-    const trialSupport = currentLanguage === "pt"
+    const trialSupport = free ? freeCopy : currentLanguage === "pt"
       ? `${pricing.trialDays} dias gratuitos. Sem cartão de crédito. Depois, ${formatReais(pricing.standardDisplayedPrice)}/mês. Cancele quando quiser.`
       : currentLanguage === "es" ? `${pricing.trialDays} días gratis. Sin tarjeta de crédito. Después, ${formatReais(pricing.standardDisplayedPrice)}/mes. Cancela cuando quieras.`
       : `${pricing.trialDays} days free. No credit card required. Then ${formatReais(pricing.standardDisplayedPrice)}/month. Cancel anytime.`;
