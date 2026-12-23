@@ -43,3 +43,5 @@ for p in Path('.').rglob('index.html'):
 # Apply the shared marketing footer link after localized HTML is generated.
 import runpy
 runpy.run_path('localization/about-footer.py', run_name='__main__')
+
+runpy.run_path('localization/flow-dashboard.py', run_name='__main__')

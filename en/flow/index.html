@@ -37,15 +37,24 @@
         <div class="flow-hero-copy">
           <h1 id="flow-title">Manage your procedures from request to completion</h1>
           <p class="flow-hero-lead">Keep your schedule, procedure records, and outstanding fees organized in one place, from request to completion.</p>
-          <div class="flow-hero-actions">
-            <a href="#international-signup" class="button primary">Start Free Trial</a>
+          <div class="flow-localized-access">
+            <div class="flow-access-options">
+              <p class="flow-apple-headline" data-flow-apple-offer hidden>Your first 3 procedures are free, with no time limit.</p>
+              <div class="flow-access-option" data-flow-apple-offer hidden>
+                <a class="flow-app-store-badge" href="https://apps.apple.com/br/app/medipath-flow/id6824710389" target="_blank" rel="noopener noreferrer" aria-label="Download Medipath Flow on the Brazilian App Store"><img src="/assets/brand/App-Store-Badge-Baixar-na-App-Store-pt-BR.svg" alt="" /></a>
+                <p class="flow-access-description">Then R$49/month to add more procedures.</p>
+              </div>
+              <div class="flow-access-option" data-flow-web-offer hidden>
+                <a href="#international-signup" class="button primary flow-access-button">Start free web trial</a>
+              </div>
+            </div>
             <a href="https://app.medipath-ai.com/" class="family-text-link" data-login-link="">Log in to Flow</a>
           </div>
           <p class="flow-trial-note">Availability varies by practice country.</p>
         </div>
         <figure class="flow-dashboard-frame">
-          <img src="/assets/flow-v2/dashboard.png" width="603" height="1304" alt="Product screenshots and walkthrough shown in Brazilian Portuguese." fetchpriority="high">
-        <figcaption class="international-media-caption">Product screenshots and walkthrough shown in Brazilian Portuguese.</figcaption></figure>
+          <img src="/assets/flow-v2/dashboard-en.png" width="792" height="1620" alt="Medipath Flow dashboard with Dashboard, Pending, Scheduled and Completed navigation" fetchpriority="high">
+        </figure>
       </section>
 
       <section class="section flow-questions" aria-label="Keep procedure work in one place" data-flow-tabs="">
@@ -77,7 +86,8 @@
 
         <div class="flow-question-panel flow-video-panel" id="flow-panel-video" role="tabpanel" aria-labelledby="flow-tab-video" tabindex="0" hidden="">
           <h2>See Flow in action</h2>
-          <button class="flow-video-launch" type="button" aria-controls="flow-walkthrough-player" aria-expanded="false">
+          <p id="flow-walkthrough-language">The walkthrough is in Brazilian Portuguese.</p>
+          <button class="flow-video-launch" aria-describedby="flow-walkthrough-language" type="button" aria-controls="flow-walkthrough-player" aria-expanded="false">
             <img src="/assets/flow-v2/flow-walkthrough-poster.jpg" width="512" height="910" alt="" loading="lazy">
             <span>Play the Flow walkthrough</span>
           </button>
@@ -93,7 +103,7 @@
 
 
 
-    <aside class="family-crosslink section"><a href="/en/cases/">Explore Medipath Cases, free for physicians</a></aside><section class="section pricing-section conversion-section international-signup" id="international-signup"><div class="pricing-copy conversion-heading"><h2>One simple plan. Everything included.</h2></div><div class="conversion-layout"><article class="pricing-card" data-international-pricing><p data-global-price role="status"></p><p>Procedure management, scheduling, financial tracking, and Online Presence.</p><p>14-day free trial · No credit card required</p></article><article aria-labelledby="pricing-price" class="pricing-card" data-brazil-pricing="" hidden="">
+    <aside class="family-crosslink section"><a href="/en/cases/">Explore Medipath Cases, free for physicians</a></aside><section class="section pricing-section conversion-section international-signup" id="international-signup"><div class="pricing-copy conversion-heading" data-flow-web-offer hidden><h2>One simple plan. Everything included.</h2></div><div class="conversion-layout"><article aria-labelledby="pricing-price" class="pricing-card" data-brazil-pricing="" hidden="">
 <div>
 <p class="doctor-plan-label">Individual plan for doctors</p>
 <p class="pricing-standard-price" data-pricing-standard="" hidden=""></p>
@@ -108,10 +118,11 @@
 </div>
 </article><div class="international-card">
 
-   <p data-signup-status="" role="status">International registration is currently closed.</p>
+   <p data-signup-status="" hidden role="status">International registration is currently closed.</p>
    <p data-offer="" hidden=""></p>
+   <p data-global-price role="status" hidden></p>
 
-   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>Country<select name="practiceCountry" required=""><option value="">Choose a country</option></select></label><fieldset data-global-fields>
+   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>Country<select name="practiceCountry" required=""><option value="">Choose a country</option></select></label><fieldset data-global-fields hidden>
     <div class="international-fields">
     <label>Full Name<input name="doctorName" autocomplete="name" minlength="2" maxlength="120" required=""></label>
     <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required=""></label>
@@ -127,7 +138,16 @@
     <label class="international-check"><input name="agreements" type="checkbox" required=""> I accept the Terms of Use and Privacy Policy.</label>
     <div data-turnstile=""></div>
     <button class="button primary" type="submit">Start Free Trial</button>
-   </fieldset></form><div data-brazil-inline hidden><form class="access-form trial-signup-form" id="trial-signup-form">
+   </fieldset></form>
+          <div class="flow-prelaunch" data-flow-prelaunch hidden>
+            <h2>Medipath Flow is coming to your country.</h2>
+            <p>We're preparing for our international launch.</p>
+            <p>Interested in trying Medipath Flow ahead of its official release? Get in touch with us.</p>
+            <div class="flow-prelaunch-actions">
+              <a class="button primary" href="mailto:contact@medipath-ai.com?subject=Medipath%20Flow%20-%20Early%20Access&amp;body=Hello%2C%20I%20am%20interested%20in%20trying%20Medipath%20Flow%20ahead%20of%20its%20official%20launch%20in%20my%20country.%20Could%20you%20send%20me%20more%20information%3F">Email us</a>
+              <a class="button secondary" href="https://wa.me/5581986990144?text=Hello%2C%20I%20am%20interested%20in%20trying%20Medipath%20Flow%20ahead%20of%20its%20official%20launch%20in%20my%20country.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </div><div data-brazil-inline hidden><form class="access-form trial-signup-form" id="trial-signup-form">
           <label>
             <span>Full name</span>
             <input name="full_name" type="text" autocomplete="name" minlength="2" maxlength="120" required />
@@ -205,4 +225,4 @@
 
 
 <script src="/flow-tabs.js" defer=""></script>
-<script src="/localization/commercial-routing.js?v=20261203"></script><script src="/onboarding-config.js"></script><script src="/onboarding-client.js"></script><script src="/onboarding.js?v=20261203-global"></script><script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js"></script><script type="module" src="/global-signup-ux.js?v=20261203-global"></script><script src="/signup-language-handoff.js" defer></script></body></html>
+<script src="/localization/commercial-routing.js?v=20261203"></script><script src="/onboarding-config.js"></script><script src="/onboarding-client.js"></script><script src="/onboarding.js?v=20261203-global"></script><script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js"></script><script type="module" src="/global-signup-ux.js?v=flow-prelaunch"></script><script src="/signup-language-handoff.js" defer></script></body></html>

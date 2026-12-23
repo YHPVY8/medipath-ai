@@ -15,7 +15,7 @@
 .international-signup fieldset { border:0; padding:0; margin:0; min-width:0; }
 .international-signup [data-global-fields] { grid-column:1/-1; }
 .international-signup [data-brazil-inline] { margin-top:16px; }
-.international-signup [data-global-price] { font-size:2rem; font-weight:700; }
+.international-signup [data-global-price] { color:#506674; font-size:.9rem; }
 
 .international-signup [data-offer] { display:none; }
 
@@ -38,6 +38,24 @@
  .flow-page .flow-language-control select { min-height:44px; font-size:.76rem; }
 }
 
-/* The existing App Store control stays visible, without claiming unsupported availability. */
-.flow-app-store-badge[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
-[data-brazil-pricing][hidden],[data-international-pricing][hidden]{display:none!important}
+
+.flow-page [data-flow-web-offer][hidden],
+.flow-page [data-flow-apple-offer][hidden],
+.flow-page [data-brazil-pricing][hidden],
+.flow-page [data-flow-prelaunch][hidden],
+.flow-page [data-global-fields][hidden] { display:none !important; }
+
+.flow-localized-access { grid-area:actions; width:100%; }
+.flow-localized-access > .family-text-link { display:inline-flex; align-items:center; min-height:44px; }
+.flow-localized-access .flow-access-button { white-space:normal; }
+.flow-access-options:not(:has(.flow-access-option:not([hidden]))) { display:none; }
+.flow-access-options:has(.flow-access-option[hidden]) { grid-template-columns:minmax(0,1fr); }
+.flow-intro .flow-access-options:has(.flow-access-option[hidden]) { width:100%; max-width:190px; }
+
+.flow-page .conversion-layout:not(:has([data-brazil-pricing]:not([hidden]))) {
+  grid-template-columns:minmax(0, 1fr);
+}
+.flow-prelaunch { max-width:41rem; padding-top:1rem; }
+.flow-prelaunch h2 { margin:0; color:#0b3157; font-size:clamp(1.2rem, 3vw, 1.55rem); line-height:1.25; }
+.flow-prelaunch-actions { display:flex; flex-wrap:wrap; gap:.65rem; }
+.flow-prelaunch-actions .button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:8.5rem; padding:.6rem 1rem; }

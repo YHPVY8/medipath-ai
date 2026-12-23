@@ -6,7 +6,7 @@
     <title>Medipath Flow | Menos tarefas. Mais medicina.</title>
     <meta
       name="description"
-      content="Medipath Flow organiza pacientes, procedimentos, documentos e Presença Online. Conheça a plataforma e comece seu teste de 14 dias."
+      content="Medipath Flow organiza pacientes, procedimentos, documentos e Presença Online. Conheça o acesso pelo iPhone e pela web."
     />
     <meta name="theme-color" content="#0b7f8c" />
     <link rel="canonical" href="https://medipath-ai.com/flow/" />
@@ -43,12 +43,13 @@
         <div class="flow-hero-copy">
           <h1 id="flow-title" data-family-en="What if your procedures practically organized themselves?">E se seus procedimentos praticamente se organizassem sozinhos?</h1>
           <p class="flow-hero-lead" data-family-en="Organize and follow your medical procedures in one app.">Organize e acompanhe seus procedimentos médicos em um único aplicativo.</p>
-          <p class="flow-trial-note">14 dias de teste grátis nas duas opções</p>
           <div class="flow-access-options" aria-label="Opções para acessar o Medipath Flow">
-            <div class="flow-access-option">
+            <p class="flow-apple-headline" data-flow-apple-offer hidden>Seus 3 primeiros procedimentos são grátis, sem limite de tempo.</p>
+            <div class="flow-access-option" data-flow-apple-offer hidden>
               <a class="flow-app-store-badge" href="https://apps.apple.com/br/app/medipath-flow/id6824710389" target="_blank" rel="noopener noreferrer" aria-label="Baixar o Medipath Flow na App Store"><img src="/assets/brand/App-Store-Badge-Baixar-na-App-Store-pt-BR.svg" alt="Baixar na App Store" /></a>
+              <p class="flow-access-description" data-flow-apple-offer hidden>Depois, R$49/mês para cadastrar mais procedimentos.</p>
             </div>
-            <div class="flow-access-option">
+            <div class="flow-access-option" data-flow-web-offer hidden>
               <a href="#teste-gratuito" class="button primary flow-access-button" aria-label="Web App / Android / Computador"><span aria-hidden="true">Web App</span><span class="flow-access-desktop-label" aria-hidden="true">Android / Computador</span></a>
               <p class="flow-access-devices">Android / Computador</p>
               <p class="flow-access-description">App para Android em breve</p>
@@ -56,7 +57,7 @@
           </div>
         </div>
         <figure class="flow-dashboard-frame">
-          <img src="/assets/flow-v2/dashboard.png" width="603" height="1304" alt="Painel completo do Medipath Flow, com Dashboard, Pendentes, Agendados e Concluídos na navegação inferior" fetchpriority="high" />
+          <img src="/assets/flow-v2/dashboard-pt.png" width="792" height="1620" alt="Painel do Medipath Flow com navegação para Dashboard, Pendentes, Agendados e Concluídos" fetchpriority="high" />
         </figure>
       </section>
 
@@ -104,7 +105,7 @@
 
 
       <section class="section pricing-section conversion-section international-signup" id="plano" aria-labelledby="conversion-title">
-        <div class="pricing-copy conversion-heading">
+        <div class="pricing-copy conversion-heading" data-flow-web-offer hidden>
           <p class="eyebrow" data-preview-i18n="pricing.eyebrow">Plano</p>
           <h2 id="conversion-title" data-preview-i18n="pricing.title">Um plano simples. Tudo incluído.</h2>
           <p class="profile-choice-label" id="profile-choice-label" data-preview-i18n="pricing.chooseProfile">Escolha seu perfil</p>
@@ -115,7 +116,6 @@
         </div>
 
         <div class="conversion-layout pricing-panel" id="pricing-doctors-panel" role="tabpanel" aria-labelledby="pricing-doctors-tab">
-        <article class="pricing-card" data-international-pricing><p data-global-price role="status"></p><p>Gestão de procedimentos, agenda, acompanhamento financeiro e Presença Online.</p><p>14 dias de teste grátis · Sem cartão de crédito</p></article>
 <article class="pricing-card" data-brazil-pricing hidden aria-labelledby="pricing-price">
           <div>
             <p class="doctor-plan-label" data-preview-i18n="pricing.doctorPlan">Plano individual para médicos</p>
@@ -131,10 +131,11 @@
           </div>
         </article>
 
-        <div class="conversion-signup international-card international-signup" id="teste-gratuito">   <p data-signup-status="" role="status">O cadastro internacional está fechado no momento.</p>
+        <div class="conversion-signup international-card international-signup" id="teste-gratuito">   <p data-signup-status="" hidden role="status">O cadastro internacional está fechado no momento.</p>
    <p data-offer="" hidden=""></p>
+   <p data-global-price role="status" hidden></p>
 
-   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>País<select name="practiceCountry" required=""><option value="">Selecione um país</option></select></label><fieldset data-global-fields>
+   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>País<select name="practiceCountry" required=""><option value="">Selecione um país</option></select></label><fieldset data-global-fields hidden>
     <div class="international-fields">
     <label>Nome Completo<input name="doctorName" autocomplete="name" minlength="2" maxlength="120" required=""></label>
     <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required=""></label>
@@ -150,7 +151,16 @@
     <label class="international-check"><input name="agreements" type="checkbox" required=""> Aceito os Termos de Uso e a Política de Privacidade.</label>
     <div data-turnstile=""></div>
     <button class="button primary" type="submit">Começar teste gratuito</button>
-   </fieldset></form><div data-brazil-inline hidden>
+   </fieldset></form>
+          <div class="flow-prelaunch" data-flow-prelaunch hidden>
+            <h2>O Medipath Flow chegará em breve ao seu país.</h2>
+            <p>Estamos preparando nosso lançamento internacional.</p>
+            <p>Tem interesse em experimentar o Medipath Flow antes do lançamento oficial? Entre em contato.</p>
+            <div class="flow-prelaunch-actions">
+              <a class="button primary" href="mailto:contact@medipath-ai.com?subject=Medipath%20Flow%20-%20Acesso%20antecipado&amp;body=Ol%C3%A1%2C%20tenho%20interesse%20em%20experimentar%20o%20Medipath%20Flow%20antes%20do%20lan%C3%A7amento%20oficial%20no%20meu%20pa%C3%ADs.%20Poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F">Enviar e-mail</a>
+              <a class="button secondary" href="https://wa.me/5581986990144?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20experimentar%20o%20Medipath%20Flow%20antes%20do%20lan%C3%A7amento%20oficial%20no%20meu%20pa%C3%ADs.%20Poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </div><div data-brazil-inline hidden>
         <form class="access-form trial-signup-form" id="trial-signup-form">
           <label>
             <span data-preview-i18n="form.name">Nome Completo</span>
@@ -272,5 +282,5 @@
   <script src="/family.js?v=20261203-global"></script>
 <script src="/flow-tabs.js"></script>
 <!-- signup-handoff:start --><script src="/signup-handoff.js" defer></script><!-- signup-handoff:end -->
-<script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js"></script><script type="module" src="/global-signup-ux.js?v=20261203-global"></script><script src="/localization/app-store-routing.js" defer></script><script src="/signup-language-handoff.js" defer></script></body>
+<script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js"></script><script type="module" src="/global-signup-ux.js?v=flow-prelaunch"></script><script src="/signup-language-handoff.js" defer></script></body>
 </html>
