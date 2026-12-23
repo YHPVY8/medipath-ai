@@ -44,7 +44,7 @@ test("Brazilian Flow presents App Store and Web App access while preserving sign
   assert.equal((current.match(/class="flow-app-store-badge/g) || []).length, 1, "exactly one App Store badge is rendered");
   assert.doesNotMatch(form(current), /flow-app-store-badge/, "badge is outside the signup form");
   const currentHero = hero(current);
-  assert.match(current, /href="\/flow-preview\.css\?v=20261111-cta-layout-fix"/, "Brazilian page requests the corrected responsive stylesheet");
+  assert.match(current, /href="\/flow-preview\.css\?v=flow-country-cta-1"/, "Brazilian page requests the corrected responsive stylesheet");
   assert.doesNotMatch(currentHero, /14 dias/, "web trial copy stays out of the Apple-focused hero");
   assert.match(currentHero, /data-flow-apple-offer hidden>Seus 3 primeiros procedimentos são grátis, sem limite de tempo\.<\/p>[\s\S]*?flow-app-store-badge[\s\S]*?data-flow-apple-offer hidden>Depois, R\$49\/mês para cadastrar mais procedimentos\.<\/p>/);
   assert.doesNotMatch(currentHero, /data-family-en="14 days free in both options\./, "the Brazilian trial message remains Portuguese regardless of saved language preference");
@@ -68,7 +68,7 @@ test("Brazilian Flow presents App Store and Web App access while preserving sign
   assert.match(css, /\.flow-page \.flow-app-store-badge img\{height:60px\}/);
   assert.match(css, /\.flow-brazil-access-page \.flow-intro\{grid-template-areas:"title" "lead" "visual" "actions"\}/);
   assert.match(css, /\.flow-page \.flow-access-options\{[^}]*grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/, "mobile access controls use a two-column row");
-  assert.match(css, /@media\(min-width:761px\)[\s\S]*\.flow-page \.flow-access-options\{grid-template-columns:180px 190px;gap:10px/);
+  assert.match(css, /@media\(min-width:761px\)[\s\S]*\.flow-page \.flow-access-options\{grid-template-columns:minmax\(0,180px\) minmax\(0,190px\);gap:10px/);
   assert.match(css, /@media\(max-width:760px\)[\s\S]*\.flow-page \.flow-access-button \.flow-access-desktop-label\{display:none\}[\s\S]*\.flow-brazil-access-page \.flow-access-devices\{display:block\}/);
 });
 
@@ -108,7 +108,7 @@ test("Flow language selectors stay compact, accessible, and on the existing rout
   ];
   for (const [route, label, selected, selectedName] of expected) {
     const html = read(route);
-    assert.ok(html.includes('<link rel="stylesheet" href="/flow-international.css?v=20261203-global">'));
+    assert.ok(html.includes('<link rel="stylesheet" href="/flow-international.css?v=flow-country-cta-1">'));
     assert.equal((html.match(/data-flow-language/g) || []).length, 1);
     assert.match(html, new RegExp(`<select aria-label="${label}" data-flow-language>`));
     assert.match(html, /<span class="sr-only">/);

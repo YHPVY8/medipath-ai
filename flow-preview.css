@@ -27,7 +27,9 @@
 .flow-page .flow-trial-note{grid-area:note;width:100%;max-width:420px;margin:4px 0 0;color:#506674;font-size:.82rem;line-height:1.45;text-align:center}
 
 .flow-brazil-access-page .flow-header-login{display:inline-flex;align-items:center;justify-content:center;min-height:38px;color:#087c88;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.flow-page .flow-access-options{grid-area:actions;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:420px;margin:0;align-items:start}
+.flow-page .flow-access-options{grid-area:actions;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"offer offer" "apple web";gap:10px;width:100%;max-width:420px;margin:0;align-items:start}
+.flow-page .flow-access-option[data-flow-apple-offer]{grid-area:apple}
+.flow-page .flow-access-option[data-flow-web-offer]{grid-area:web}
 .flow-page .flow-access-option{display:flex;min-width:0;flex-direction:column;align-items:stretch;text-align:center}
 .flow-brazil-access-page .flow-access-devices{display:none;margin:4px 0 0;color:#506674;font-size:.78rem;line-height:1.3;white-space:nowrap}
 .flow-page .flow-access-description{margin:3px 0 0;color:#506674;font-size:.72rem;line-height:1.3}
@@ -35,7 +37,7 @@
 .flow-page .flow-access-button .flow-access-desktop-label{display:block}
 .flow-page .flow-app-store-badge{min-height:60px;margin:0;justify-content:center}
 .flow-page .flow-hero-actions .flow-apple-headline{width:100%;margin:0;color:#0b3157;font-size:.84rem;font-weight:700;line-height:1.4;text-align:left}
-.flow-page .flow-apple-headline{grid-column:1/-1;margin:0;color:#0b3157;font-size:.84rem;font-weight:700;line-height:1.4;text-align:left}
+.flow-page .flow-apple-headline{grid-area:offer;margin:0;color:#0b3157;font-size:.84rem;font-weight:700;line-height:1.4;text-align:left}
 
 .flow-page .flow-questions{width:min(760px,calc(100% - 36px));padding-top:4px;padding-bottom:30px}
 .flow-page .flow-video-launch:focus-visible{outline:3px solid #0b3157;outline-offset:3px}
@@ -84,7 +86,7 @@
  .flow-page .flow-hero-actions .button{min-width:205px}
  .flow-page .flow-hero-actions .family-text-link{padding:8px 5px}
  .flow-page .flow-trial-note{text-align:left}
- .flow-page .flow-access-options{grid-template-columns:180px 190px;gap:10px;width:max-content;max-width:100%;justify-content:start}
+ .flow-page .flow-access-options{grid-template-columns:minmax(0,180px) minmax(0,190px);gap:10px;width:100%;max-width:380px}
  .flow-brazil-access-page .flow-access-devices{display:none}
  .flow-page .flow-questions{padding-top:4px;padding-bottom:42px}
  .flow-question-panel h2{font-size:1.5rem}

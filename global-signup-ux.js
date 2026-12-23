@@ -4,6 +4,7 @@ const webOffer = document.querySelectorAll('[data-flow-web-offer], [data-brazil-
 const appleOffer = document.querySelectorAll('[data-flow-apple-offer]');
 const prelaunch = document.querySelector('[data-flow-prelaunch]');
 const status = document.querySelector('[data-global-price]');
+const countryPrompt = document.querySelector('[data-flow-country-prompt]');
 const config = window.MedipathCommercial;
 const language = document.documentElement.lang.slice(0, 2);
 const messages = {
@@ -21,6 +22,7 @@ async function update() {
   for (const element of webOffer) element.hidden = true;
   const appleAvailable = brazil && config.appStore.verifiedCountries.includes(selected);
   for (const element of appleOffer) element.hidden = !appleAvailable;
+  countryPrompt.hidden = Boolean(selected);
   prelaunch.hidden = !selected || brazil;
   status.hidden = !brazil;
   status.textContent = brazil ? messages.checking : '';
@@ -50,5 +52,22 @@ async function update() {
   }
 }
 
-country.addEventListener('change', update);
+let countryChanged = false;
+country.addEventListener('change', () => {
+  countryChanged = true;
+  void update();
+});
+countryPrompt.addEventListener('click', event => {
+  event.preventDefault();
+  country.focus();
+  country.scrollIntoView({ block: 'center' });
+});
 void update();
+
+// The visitor lookup suggests an editable default only when no country is already selected.
+window.MedipathLocale?.countryPromise.then(suggested => {
+  if (countryChanged || country.value || !suggested ||
+      !Array.from(country.options).some(option => option.value === suggested)) return;
+  country.value = suggested;
+  country.dispatchEvent(new Event('change'));
+});

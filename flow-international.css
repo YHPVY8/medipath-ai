@@ -49,7 +49,14 @@
 .flow-localized-access > .family-text-link { display:inline-flex; align-items:center; min-height:44px; }
 .flow-localized-access .flow-access-button { white-space:normal; }
 .flow-access-options:not(:has(.flow-access-option:not([hidden]))) { display:none; }
-.flow-access-options:has(.flow-access-option[hidden]) { grid-template-columns:minmax(0,1fr); }
+.flow-access-options:has(.flow-access-option[data-flow-web-offer][hidden]) {
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"offer" "apple";
+}
+.flow-access-options:has(.flow-access-option[data-flow-apple-offer][hidden]) {
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"web";
+}
 .flow-intro .flow-access-options:has(.flow-access-option[hidden]) { width:100%; max-width:190px; }
 
 .flow-page .conversion-layout:not(:has([data-brazil-pricing]:not([hidden]))) {
@@ -59,3 +66,6 @@
 .flow-prelaunch h2 { margin:0; color:#0b3157; font-size:clamp(1.2rem, 3vw, 1.55rem); line-height:1.25; }
 .flow-prelaunch-actions { display:flex; flex-wrap:wrap; gap:.65rem; }
 .flow-prelaunch-actions .button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:8.5rem; padding:.6rem 1rem; }
+
+.flow-country-prompt { grid-area:actions; display:inline-flex; align-items:center; min-height:44px; }
+.flow-country-prompt[hidden] { display:none; }

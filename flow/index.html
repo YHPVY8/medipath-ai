@@ -27,8 +27,8 @@
     <link rel="stylesheet" href="/styles.css?v=20260828-canonical-brand" />
     <link rel="stylesheet" href="/product.css?v=20260901-approved-release" />
   <link rel="stylesheet" href="/family.css" />
-<link rel="stylesheet" href="/flow-preview.css?v=20261111-cta-layout-fix" />
-<link rel="stylesheet" href="/flow-international.css?v=20261203-global">
+<link rel="stylesheet" href="/flow-preview.css?v=flow-country-cta-1" />
+<link rel="stylesheet" href="/flow-international.css?v=flow-country-cta-1">
 <script src="/localization/website-locale.js?v=20261203" ></script><link rel="alternate" hreflang="pt-BR" href="https://medipath-ai.com/flow/" /><link rel="alternate" hreflang="en" href="https://medipath-ai.com/en/flow/" /><link rel="alternate" hreflang="es" href="https://medipath-ai.com/es/flow/" /><link rel="alternate" hreflang="x-default" href="https://medipath-ai.com/flow/" /></head>
   <body class="trial-preview flow-page flow-brazil-access-page">
 <header class="master-header">
@@ -43,6 +43,7 @@
         <div class="flow-hero-copy">
           <h1 id="flow-title" data-family-en="What if your procedures practically organized themselves?">E se seus procedimentos praticamente se organizassem sozinhos?</h1>
           <p class="flow-hero-lead" data-family-en="Organize and follow your medical procedures in one app.">Organize e acompanhe seus procedimentos médicos em um único aplicativo.</p>
+          <a class="family-text-link flow-country-prompt" data-flow-country-prompt href="#flow-practice-country">Selecione seu país de atuação</a>
           <div class="flow-access-options" aria-label="Opções para acessar o Medipath Flow">
             <p class="flow-apple-headline" data-flow-apple-offer hidden>Seus 3 primeiros procedimentos são grátis, sem limite de tempo.</p>
             <div class="flow-access-option" data-flow-apple-offer hidden>
@@ -135,7 +136,7 @@
    <p data-offer="" hidden=""></p>
    <p data-global-price role="status" hidden></p>
 
-   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>País<select name="practiceCountry" required=""><option value="">Selecione um país</option></select></label><fieldset data-global-fields hidden>
+   <form class="access-form trial-signup-form" method="post" data-international-form="">   <label>País<select id="flow-practice-country" name="practiceCountry" required=""><option value="">Selecione um país</option></select></label><fieldset data-global-fields hidden>
     <div class="international-fields">
     <label>Nome Completo<input name="doctorName" autocomplete="name" minlength="2" maxlength="120" required=""></label>
     <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required=""></label>
@@ -282,5 +283,5 @@
   <script src="/family.js?v=20261203-global"></script>
 <script src="/flow-tabs.js"></script>
 <!-- signup-handoff:start --><script src="/signup-handoff.js" defer></script><!-- signup-handoff:end -->
-<script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js"></script><script type="module" src="/global-signup-ux.js?v=flow-prelaunch"></script><script src="/signup-language-handoff.js" defer></script></body>
+<script src="/flow-international-config.js" defer></script><script type="module" src="/flow-international.js?v=flow-country-cta-1"></script><script type="module" src="/global-signup-ux.js?v=flow-country-cta-1"></script><script src="/signup-language-handoff.js" defer></script></body>
 </html>
