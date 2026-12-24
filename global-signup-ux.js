@@ -23,20 +23,26 @@ const localized = {
 }[language];
 const webCTA = document.querySelector('.flow-access-option[data-flow-web-offer]');
 const webCTAButton = webCTA.querySelector('a');
-const originalWebCTA = webCTAButton.textContent;
+const originalWebCTA = Array.from(webCTAButton.childNodes, node => node.cloneNode(true));
+const originalWebCTALabel = webCTAButton.getAttribute('aria-label');
 const freeCTA = {pt:'Criar conta gratuita na web', en:'Create free web account', es:'Crear cuenta gratuita en la web'}[language];
 document.addEventListener('medipath-international-web-ready', event => {
   if (country.value === 'BR') return;
   const ready = Boolean(event.detail && event.detail === country.value);
   webCTA.hidden = !ready;
-  if (ready) webCTAButton.textContent = freeCTA;
+  if (ready) {
+    webCTAButton.textContent = freeCTA;
+    webCTAButton.setAttribute('aria-label', freeCTA);
+  }
 });
 let pendingQuote;
 async function update() {
   pendingQuote?.abort();
   const selected = country.value;
   const brazil = selected === 'BR';
-  webCTAButton.textContent = originalWebCTA;
+  webCTAButton.replaceChildren(...originalWebCTA.map(node => node.cloneNode(true)));
+  if (originalWebCTALabel === null) webCTAButton.removeAttribute('aria-label');
+  else webCTAButton.setAttribute('aria-label', originalWebCTALabel);
 
   for (const element of webOffer) element.hidden = true;
   const appleAvailable = Boolean(selected) && config.appStore.verifiedCountries.includes(selected) &&

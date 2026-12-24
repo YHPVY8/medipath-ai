@@ -69,3 +69,8 @@
 
 .flow-country-prompt { grid-area:actions; display:inline-flex; align-items:center; min-height:44px; }
 .flow-country-prompt[hidden] { display:none; }
+
+/* Restore the existing access-button layout and place freemium terms before the launch offer. */
+.flow-page .flow-access-button:not(:has(span)) { white-space:normal; }
+.flow-page [data-brazil-pricing] .pricing-terms { border-top:0; padding-top:0; }
+.flow-page [data-brazil-pricing] .pricing-terms p { color:#0b3157; }
