@@ -70,7 +70,7 @@ async function update() {
     if (request.signal.aborted) return;
     if (quote.websiteVisible !== true || quote.emergencyPaused !== false ||
         !Number.isFinite(quote.standardDisplayedPrice) || quote.standardDisplayedPrice <= 0 ||
-        !Number.isSafeInteger(quote.trialDays) || quote.trialDays <= 0) {
+        quote.accessModel !== "procedure_allowance") {
       throw new Error('Quote unavailable');
     }
     window.dispatchEvent(new CustomEvent('medipath-pricing-display', { detail: quote }));
