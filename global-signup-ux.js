@@ -13,17 +13,46 @@ const messages = {
   es: { checking: 'Consultando la disponibilidad web…', unavailable: 'La oferta web no está disponible en este momento.' },
 }[language];
 
+const badge = document.querySelector('.flow-app-store-badge');
+const details = badge.closest('.flow-access-option').querySelector('.flow-access-description');
+const original = [badge.href, badge.getAttribute('aria-label'), details.textContent];
+const localized = {
+  pt: ['Baixar na App Store','Consulte o preço mensal na App Store antes de assinar.'],
+  en: ['Download on the App Store','Check the monthly price in the App Store before subscribing.'],
+  es: ['Descargar en el App Store','Consulta el precio mensual en el App Store antes de suscribirte.']
+}[language];
+const webCTA = document.querySelector('.flow-access-option[data-flow-web-offer]');
+const webCTAButton = webCTA.querySelector('a');
+const originalWebCTA = webCTAButton.textContent;
+const freeCTA = {pt:'Criar conta gratuita na web', en:'Create free web account', es:'Crear cuenta gratuita en la web'}[language];
+document.addEventListener('medipath-international-web-ready', event => {
+  if (country.value === 'BR') return;
+  const ready = Boolean(event.detail && event.detail === country.value);
+  webCTA.hidden = !ready;
+  if (ready) webCTAButton.textContent = freeCTA;
+});
 let pendingQuote;
 async function update() {
   pendingQuote?.abort();
   const selected = country.value;
   const brazil = selected === 'BR';
+  webCTAButton.textContent = originalWebCTA;
 
   for (const element of webOffer) element.hidden = true;
-  const appleAvailable = brazil && config.appStore.verifiedCountries.includes(selected);
+  const appleAvailable = Boolean(selected) && config.appStore.verifiedCountries.includes(selected) &&
+    (brazil || window.MEDIPATH_INTERNATIONAL?.verifiedAppleLinks?.[selected] === true);
+  if (brazil || !appleAvailable) {
+    badge.href = original[0];
+    badge.setAttribute('aria-label', original[1]);
+    details.textContent = original[2];
+  } else {
+    badge.href = 'https://apps.apple.com/app/id6824710389';
+    badge.setAttribute('aria-label', localized[0]);
+    details.textContent = localized[1];
+  }
   for (const element of appleOffer) element.hidden = !appleAvailable;
   countryPrompt.hidden = Boolean(selected);
-  prelaunch.hidden = !selected || brazil;
+  prelaunch.hidden = !selected || brazil || appleAvailable;
   status.hidden = !brazil;
   status.textContent = brazil ? messages.checking : '';
   if (!brazil) return;
