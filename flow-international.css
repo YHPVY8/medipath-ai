@@ -17,7 +17,7 @@
 .international-signup [data-brazil-inline] { margin-top:16px; }
 .international-signup [data-global-price] { color:#506674; font-size:.9rem; }
 
-.international-signup [data-offer] { display:none; }
+.international-signup [data-offer]:not([hidden]) { display:block; }
 
 /* Match the existing six-field signup grid, with country as a full-width row. */
 .international-signup form[data-international-form] > label { grid-column:1/-1; }
