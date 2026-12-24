@@ -150,7 +150,13 @@
   let submitting = false;
   let commercialPricing = null;
 
+  const freeCopy = {
+    pt: { "form.submit": "Criar conta gratuita", "pricing.trial": "3 primeiros procedimentos grátis · Sem limite de tempo · Sem cartão de crédito", "trial.title": "Comece com 3 procedimentos grátis.", "trial.support": "Crie sua conta sem pagar. Assine somente para cadastrar procedimentos adicionais. Confira o preço antes de assinar." },
+    en: { "form.submit": "Create free account", "pricing.trial": "First 3 procedures free · No expiration · No credit card required", "trial.title": "Start with 3 free procedures.", "trial.support": "Create an account without paying. Subscribe only to add further procedures. Check the price before subscribing." },
+    es: { "form.submit": "Crear cuenta gratuita", "pricing.trial": "3 primeros procedimientos gratis · Sin caducidad · Sin tarjeta de crédito", "trial.title": "Empieza con 3 procedimientos gratis.", "trial.support": "Crea una cuenta sin pagar. Suscríbete solo para añadir más procedimientos. Consulta el precio antes de suscribirte." },
+  };
   function translate(key) {
+    if (embeddedGlobal && freeCopy[currentLanguage]?.[key]) return freeCopy[currentLanguage][key];
     return copy[currentLanguage]?.[key] || copy.pt[key] || key;
   }
 
@@ -192,6 +198,8 @@
     const practiceCountry = document.querySelector("[name=practiceCountry]");
     if (practiceCountry && practiceCountry.value !== "BR") return;
     const pricing = commercialPricing;
+    const free = pricing.accessModel === "procedure_allowance";
+    if (embeddedGlobal && !free) return;
     const offerVisible = pricing.effectiveLaunchOfferActive === true;
     const displayedPrice = offerVisible ? pricing.launchDisplayedPrice : pricing.standardDisplayedPrice;
     const month = currentLanguage === "pt" ? "por mês" : currentLanguage === "es" ? "al mes" : "per month";
@@ -223,15 +231,16 @@
       : currentLanguage === "es" ? "Condición especial de lanzamiento para los primeros médicos Medipath."
       : "Special launch offer for the first Medipath doctors.";
     const founderCopy = document.querySelector("[data-pricing-founder-copy]");
-    if (founderCopy) founderCopy.textContent = currentLanguage === "pt" ? pricing.founderCopy
+    if (founderCopy) founderCopy.hidden = free;
+    if (founderCopy && !free) founderCopy.textContent = currentLanguage === "pt" ? pricing.founderCopy
       : currentLanguage === "es" ? `Activa tu suscripción durante los primeros ${pricing.trialDays} días y conserva ${formatReais(pricing.launchDisplayedPrice)}/mes mientras permanezca activa.`
       : `Activate your subscription within the first ${pricing.trialDays} days and keep ${formatReais(pricing.launchDisplayedPrice)}/month while it remains active.`;
     const summary = document.querySelector("[data-pricing-trial-summary]");
-    if (summary) summary.textContent = trialSummary;
+    if (summary) summary.textContent = free ? freeCopy[currentLanguage]["pricing.trial"] : trialSummary;
     const title = document.querySelector("[data-trial-title]");
-    if (title) title.textContent = trialTitle;
+    if (title) title.textContent = free ? freeCopy[currentLanguage]["trial.title"] : trialTitle;
     const support = document.querySelector("[data-trial-support]");
-    if (support) support.textContent = trialSupport;
+    if (support) support.textContent = free ? freeCopy[currentLanguage]["trial.support"] : trialSupport;
   }
 
   async function loadCommercialPricing() {
@@ -417,3 +426,4 @@
   void loadCommercialPricing();
   configureTurnstile();
 })();
+
