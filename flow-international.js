@@ -5,9 +5,9 @@ const copy = {
     closed: "International registration is currently closed.",
     checking: "Checking availability…",
     unavailable: "Registration is unavailable for this practice country.",
-    live: "Eligible doctors receive a 14-day Flow trial when their workspace is created. A subscription starts billing immediately if purchased and renews monthly until canceled.",
-    preview: "Internal preview only. Eligible doctors receive a 14-day Flow trial when their workspace is created. A subscription, if chosen, starts billing immediately and renews monthly until canceled.",
-    price: "{price} USD per month",
+    live: "No payment is required to register. Your first three procedures per workspace are free and never expire. A subscription is required to add more. A subscription starts billing immediately if purchased and renews monthly until canceled.",
+    preview: "Internal preview only. No payment is required to register. Your first three procedures per workspace are free and never expire. A subscription is required to add more. A subscription, if chosen, starts billing immediately and renews monthly until canceled.",
+    price: "Web subscription: {price} USD per month when needed",
     sent: "If registration can proceed, check your email for instructions. If you already have an account, sign in or use account recovery.",
     invalid: "Check the highlighted field.",
     denied: "Registration is unavailable or the agreement versions have changed. Reload this page before trying again.",
@@ -20,9 +20,9 @@ const copy = {
     closed: "El registro internacional está cerrado por ahora.",
     checking: "Consultando disponibilidad…",
     unavailable: "El registro no está disponible para este país.",
-    live: "Los médicos elegibles reciben 14 días de prueba al crear su espacio de trabajo. Si contratas la suscripción, el cobro comienza de inmediato y se renueva cada mes hasta que la canceles.",
-    preview: "Vista previa interna. Los médicos elegibles reciben 14 días de prueba al crear su espacio de trabajo. Si contratas la suscripción, el cobro comienza de inmediato y se renueva cada mes hasta que la canceles.",
-    price: "{price} USD al mes",
+    live: "No se requiere pago para registrarse. Los tres primeros procedimientos de cada espacio de trabajo son gratuitos y no caducan. Para añadir más, necesitas una suscripción. Si contratas la suscripción, el cobro comienza de inmediato y se renueva cada mes hasta que la canceles.",
+    preview: "Vista previa interna. No se requiere pago para registrarse. Los tres primeros procedimientos de cada espacio de trabajo son gratuitos y no caducan. Para añadir más, necesitas una suscripción. Si contratas la suscripción, el cobro comienza de inmediato y se renueva cada mes hasta que la canceles.",
+    price: "Suscripción web: {price} USD al mes cuando se necesite",
     sent: "Si el registro puede continuar, recibirás instrucciones por correo. Si ya tienes una cuenta, inicia sesión o recupera el acceso.",
     invalid: "Revisa el campo indicado.",
     denied: "El registro no está disponible o los textos legales han cambiado. Actualiza la página antes de volver a intentarlo.",
@@ -35,9 +35,9 @@ const copy = {
     closed: "O cadastro internacional está fechado no momento.",
     checking: "Consultando disponibilidade…",
     unavailable: "O cadastro não está disponível para este país.",
-    live: "Médicos elegíveis recebem 14 dias de teste na criação do espaço de trabalho. Se contratar a assinatura, a cobrança começa na hora e se renova mensalmente até o cancelamento.",
-    preview: "Prévia interna. Médicos elegíveis recebem 14 dias de teste na criação do espaço de trabalho. Se contratar a assinatura, a cobrança começa na hora e se renova mensalmente até o cancelamento.",
-    price: "{price} USD por mês",
+    live: "Não é preciso pagar para se cadastrar. Os três primeiros procedimentos de cada espaço de trabalho são gratuitos, sem prazo de validade. Para adicionar mais, é preciso assinar. Se contratar a assinatura, a cobrança começa na hora e se renova mensalmente até o cancelamento.",
+    preview: "Prévia interna. Não é preciso pagar para se cadastrar. Os três primeiros procedimentos de cada espaço de trabalho são gratuitos, sem prazo de validade. Para adicionar mais, é preciso assinar. Se contratar a assinatura, a cobrança começa na hora e se renova mensalmente até o cancelamento.",
+    price: "Assinatura web: {price} USD por mês quando necessário",
     sent: "Se o cadastro puder prosseguir, você receberá instruções por e-mail. Se já tiver uma conta, entre ou recupere o acesso.",
     invalid: "Confira o campo destacado.",
     denied: "O cadastro está indisponível ou os termos mudaram. Atualize a página antes de tentar novamente.",
@@ -172,6 +172,11 @@ function loadChallenge() {
 
 practice.addEventListener("change", async () => {
   const request = ++selection;
+  document.dispatchEvent(new CustomEvent("medipath-international-web-ready", {detail: null}));
+  const section = form.querySelector('[data-global-fields]');
+  section.hidden = true;
+  section.disabled = true;
+  status.hidden = true;
   const country = practice.value;
   try { sessionStorage.setItem("medipath-practice-country", country); } catch {}
   clearChallenge();
@@ -194,7 +199,8 @@ practice.addEventListener("change", async () => {
     if (request !== selection) return;
     if (offer.available !== true || offer.signupAvailable !== true || offer.environment !== environment ||
         offer.currency !== "USD" || !Number.isSafeInteger(offer.monthlyAmountMinor) || offer.monthlyAmountMinor <= 0 ||
-        (environment === "live" && offer.monthlyAmountMinor !== 2400) || offer.trialDays !== 14) throw new Error("Invalid Preview offer");
+        (environment === "live" && offer.monthlyAmountMinor !== 2400) || offer.trialDays !== 0 ||
+        offer.accessModel !== "procedure_allowance") throw new Error("Invalid procedure offer");
     const price = new Intl.NumberFormat(language, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(offer.monthlyAmountMinor / 100);
     offerText.textContent = messages.price.replace("{price}", price);
     await loadChallenge();
@@ -215,12 +221,18 @@ practice.addEventListener("change", async () => {
       "error-callback": () => { if (request === selection) token = ""; },
     });
     eligible = country;
+    document.dispatchEvent(new CustomEvent("medipath-international-web-ready", {detail: country}));
+    section.hidden = false;
+    section.disabled = false;
+    status.hidden = false;
+    document.querySelector('[data-flow-prelaunch]').hidden = true;
   } catch {
     if (request !== selection) return;
     form.hidden = false;
     button.disabled = true;
     offerText.hidden = true;
     status.textContent = messages.unavailable;
+    status.hidden = false;
   }
 });
 
@@ -242,7 +254,7 @@ function attribution() {
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
-  if (!registrationConfigured || busy || submitted || !eligible || eligible !== practice.value || !form.reportValidity()) return;
+  if (!registrationConfigured || busy || submitted || !eligible || eligible !== practice.value || !form.reportValidity() || !fields.countryConfirmed.checked) return;
   if (!token) {
     feedback.textContent = messages.challenge;
     return;
@@ -257,7 +269,7 @@ form.addEventListener("submit", async event => {
     ...(value("state") ? {state: value("state")} : {}),
     ...(value("specialty") ? {specialty: value("specialty")} : {}),
     practiceCountry: eligible,
-    practiceCountryConfirmed: Boolean(eligible && eligible === practice.value),
+    practiceCountryConfirmed: Boolean(fields.countryConfirmed.checked && eligible && eligible === practice.value),
     turnstileToken: token,
     ...attribution(),
     international: {
